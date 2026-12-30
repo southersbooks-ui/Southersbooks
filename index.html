@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<!-- index.html — Frank R. Southers, Official Author Website — Batch 1 of 5 -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frank R. Southers | Official Author Website — Legal Thrillers, Historical Fiction, Drama &amp; Short Stories</title>
+<meta name="description" content="The official website of Frank R. Southers, American author of legal thrillers, historical fiction, drama and short stories. Explore twelve books, authentic reviews, news and contact information.">
+<meta name="author" content="Frank R. Southers">
+<meta name="theme-color" content="#091C3A">
+<meta property="og:title" content="Frank R. Southers | Official Author Website">
+<meta property="og:description" content="Legal thrillers, historical fiction, drama and short stories by American author Frank R. Southers. Explore twelve books, reviews and news.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frank R. Southers, Author">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23091C3A'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='%23D4AF37' text-anchor='middle'%3EFS%3C/text%3E%3C/svg%3E">
+<!-- Optional font enhancement: pages remain fully readable via Georgia / system fallbacks if this link is unavailable. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============ RESET & TOKENS ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --midnight:#091C3A; --midnight-2:#0C2547; --sapphire:#164E91;
+  --gold:#D4AF37; --gold-deep:#B7952B; --white:#FFFFFF;
+  --paper:#F8F7F2; --cream:#F1E7D2;
+  --ink:#252B36; --slate:#5B6572;
+  --line:#E5E1D5; --line-gold:rgba(212,175,55,.28);
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Lato","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --nav-h:78px; --shadow:0 16px 36px rgba(9,28,58,.16);
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+body{font-family:var(--sans);font-size:16px;line-height:1.75;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+body.is-loading,body.menu-open{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:var(--sapphire);text-decoration:none;transition:color .3s ease}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.container{width:min(1180px,90%);margin:0 auto}
+.center{text-align:center}
+main{display:block;padding-top:var(--nav-h);opacity:0;transition:opacity .8s ease}
+body.page-ready main{opacity:1}
+.skip-link{position:fixed;top:-70px;left:1rem;z-index:10001;background:var(--gold);color:var(--midnight);padding:.7rem 1.2rem;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:top .3s ease}
+.skip-link:focus{top:12px;color:var(--midnight)}
+
+/* ============ BRANDED LOADING SCREEN ============ */
+.loader{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:radial-gradient(900px 480px at 50% -20%,rgba(22,78,145,.5),transparent 65%),var(--midnight);transition:opacity .8s ease,visibility 0s linear .8s}
+.loader.done{opacity:0;visibility:hidden;pointer-events:none}
+.loader-inner{text-align:center;padding:1rem}
+.loader-glasses{width:132px;height:auto;margin:0 auto 1.4rem;display:block;overflow:visible}
+.loader-glasses circle,.loader-glasses path,.loader-glasses line{stroke:var(--gold);stroke-width:2;fill:none;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:draw 1.3s cubic-bezier(.65,0,.35,1) forwards}
+.loader-glasses .g2{animation-delay:.18s}
+.loader-glasses .g3{animation-delay:.38s}
+.loader-glasses .g4{animation-delay:.55s}
+.loader-glasses .g5{animation-delay:.55s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.loader-name{font-family:var(--serif);color:#fff;font-size:clamp(1.3rem,4.5vw,2rem);letter-spacing:.22em;text-transform:uppercase;opacity:0;animation:fadeUp .9s ease .5s forwards}
+.loader-tag{margin-top:.9rem;color:var(--gold);font-size:.66rem;font-weight:700;letter-spacing:.6em;text-transform:uppercase;opacity:0;animation:fadeUp .9s ease .85s forwards}
+.loader-rule{width:0;height:1px;margin:1.2rem auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:grow 1s ease .7s forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes grow{to{width:200px}}
+
+/* ============ HEADER & NAVIGATION ============ */
+.site-header{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--midnight);border-bottom:1px solid var(--line-gold);transition:box-shadow .35s ease,background .35s ease}
+.site-header.scrolled{box-shadow:0 10px 30px rgba(0,0,0,.35);background:#081833}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:var(--nav-h);width:min(1320px,94%);margin:0 auto}
+.brand{display:flex;flex-direction:column;line-height:1.2;padding:.2rem 0}
+.brand-name{font-family:var(--serif);color:#fff;font-size:1.28rem;letter-spacing:.06em;white-space:nowrap}
+.brand-name:hover{color:#fff}
+.brand-tag{color:var(--gold);font-size:.6rem;font-weight:700;letter-spacing:.58em;text-transform:uppercase;margin-top:.15rem}
+.nav-toggle{display:none;flex-direction:column;justify-content:center;gap:6px;padding:.7rem .5rem;z-index:1002}
+.nav-toggle .bar{width:26px;height:2px;background:var(--gold);transition:transform .35s ease,opacity .35s ease}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.nav-links{display:flex;align-items:center}
+.nav-link{position:relative;display:inline-flex;align-items:center;gap:.4rem;padding:.55rem .8rem;color:#DFE4EC;font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;transition:color .3s ease}
+.nav-link:hover{color:var(--gold)}
+.nav-link.is-active{color:var(--gold)}
+.nav-link::after{content:"";position:absolute;left:50%;bottom:.1rem;width:0;height:1px;background:var(--gold);transition:width .35s ease,left .35s ease}
+.nav-link:hover::after,.nav-link.is-active::after{width:56%;left:22%}
+.has-dropdown{position:relative}
+.chev{transition:transform .35s ease}
+.has-dropdown.open .chev{transform:rotate(180deg)}
+.dropdown{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,6px);min-width:320px;background:var(--midnight-2);border:1px solid var(--line-gold);padding:.45rem 0;opacity:0;visibility:hidden;box-shadow:0 24px 48px rgba(0,0,0,.4);transition:opacity .3s ease,transform .3s ease,visibility 0s linear .3s;max-height:min(72vh,640px);overflow-y:auto}
+.dropdown::before{content:"";position:absolute;top:-5.5px;left:50%;width:9px;height:9px;background:var(--midnight-2);border-left:1px solid var(--line-gold);border-top:1px solid var(--line-gold);transform:translateX(-50%) rotate(45deg)}
+.has-dropdown.open>.dropdown,.has-dropdown:focus-within>.dropdown{opacity:1;visibility:visible;transform:translate(-50%,0);transition-delay:0s}
+.dropdown .dd-all{display:block;padding:.55rem 1.4rem;color:var(--gold);font-size:.7rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid var(--line-gold);margin-bottom:.35rem;transition:background .25s ease,color .25s ease}
+.dropdown a{display:block;padding:.42rem 1.5rem;color:#D7DDE7;font-size:.85rem;letter-spacing:.04em;transition:background .25s ease,color .25s ease}
+.dropdown a:hover,.dropdown .dd-all:hover{background:rgba(212,175,55,.12);color:var(--gold)}
+
+@media (max-width:1080px){
+  :root{--nav-h:68px}
+  .nav-toggle{display:flex}
+  .nav-menu{position:fixed;top:var(--nav-h);left:0;right:0;background:var(--midnight);border-bottom:1px solid var(--line-gold);max-height:calc(100dvh - var(--nav-h));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .35s ease,transform .35s ease,visibility 0s linear .35s;z-index:999}
+  .nav-menu.open{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+  .nav-links{display:block;padding:.6rem 0 1.2rem}
+  .nav-links>li{border-bottom:1px solid rgba(255,255,255,.06)}
+  .nav-link{display:flex;justify-content:space-between;width:100%;padding:1rem 1.4rem;font-size:.85rem}
+  .nav-link::after{display:none}
+  .nav-links .nav-link.is-active{box-shadow:inset 4px 0 0 var(--gold)}
+  .has-dropdown{position:static}
+  .dropdown{position:static;transform:none;min-width:0;max-height:none;overflow:visible;opacity:1;visibility:visible;box-shadow:none;border:0;padding:0 0 .5rem;display:none;background:transparent;transition:none}
+  .dropdown::before{display:none}
+  .has-dropdown.open>.dropdown{display:block}
+  .dropdown a,.dropdown .dd-all{padding:.5rem 1.4rem .5rem 2.2rem;border:0;margin:0;font-size:.83rem;letter-spacing:.04em;text-transform:none;color:#D7DDE7}
+  .dropdown .dd-all{color:var(--gold);font-weight:700}
+}
+
+/* ============ SECTIONS & TYPOGRAPHY ============ */
+.section{padding:clamp(4rem,7vw,6.5rem) 0;position:relative}
+.section-dark{background:radial-gradient(1000px 500px at 80% -10%,rgba(22,78,145,.4),transparent 60%),var(--midnight);color:#DFE3EA}
+.section-white{background:var(--white)}
+.section-paper{background:var(--paper)}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:.9rem}
+.section-dark .eyebrow{color:var(--gold)}
+.sec-title{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.15;color:var(--midnight);letter-spacing:.01em}
+.section-dark .sec-title{color:#fff}
+.sec-head{max-width:660px;margin:0 auto 3.4rem;text-align:center}
+.sec-head.left{text-align:left;margin-left:0}
+.gold-rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:1.3rem 0}
+.gold-rule::before,.gold-rule::after{content:"";height:1px;width:min(120px,26%);background:linear-gradient(90deg,transparent,var(--gold))}
+.gold-rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.diamond{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
+.glasses{display:block}
+.glasses *{stroke:var(--gold);stroke-width:2;fill:none;stroke-linecap:round}
+.glasses.glint{animation:glint 6s ease-in-out infinite}
+@keyframes glint{0%,100%{opacity:.55}50%{opacity:1}}
+
+/* ============ BUTTONS ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:1rem 2.2rem;font-family:var(--sans);font-size:.76rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;border:1px solid transparent;cursor:pointer;transition:all .35s ease}
+.btn-gold{background:var(--gold);color:var(--midnight);border-color:var(--gold)}
+.btn-gold:hover{background:#E2C25B;border-color:#E2C25B;transform:translateY(-3px);box-shadow:0 14px 28px rgba(212,175,55,.32);color:var(--midnight)}
+.btn-outline{background:transparent;color:var(--gold);border-color:rgba(212,175,55,.65)}
+.btn-outline:hover{background:rgba(212,175,55,.12);border-color:var(--gold);transform:translateY(-3px);color:#E9CE7C}
+.btn-ink{background:var(--midnight);color:#fff;border-color:var(--midnight)}
+.btn-ink:hover{background:var(--sapphire);border-color:var(--sapphire);transform:translateY(-3px);box-shadow:0 14px 28px rgba(9,28,58,.25);color:#fff}
+.btn-line{background:transparent;color:var(--midnight);border-color:rgba(9,28,58,.45)}
+.btn-line:hover{border-color:var(--gold-deep);color:var(--gold-deep);transform:translateY(-3px)}
+.btn-text{display:inline-flex;align-items:center;gap:.55rem;font-size:.72rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);transition:color .3s ease}
+.btn-text:hover{color:var(--sapphire)}
+.btn-text .arr{transition:transform .3s ease}
+.btn-text:hover .arr{transform:translateX(5px)}
+.section-dark .btn-text{color:var(--gold)}
+.section-dark .btn-text:hover{color:#E9CE7C}
+
+/* ============ BOOK COVERS & PLACEHOLDERS ============ */
+.cover{position:relative;display:block;aspect-ratio:2/3;background:linear-gradient(165deg,#123361,#091C3A 70%);border:1px solid rgba(9,28,58,.12);box-shadow:0 10px 26px rgba(9,28,58,.22);overflow:hidden;transition:transform .4s ease,box-shadow .4s ease}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(212,175,55,.12) 50%,transparent 65%);transform:translateX(-120%);animation:shimmer 1.8s ease-in-out infinite;z-index:1}
+.cover.img-loaded::before{display:none}
+.cover.no-img::after{content:"";position:absolute;inset:9px;border:1px solid rgba(212,175,55,.45);pointer-events:none;z-index:2}
+.cover img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover}
+.cover-fallback{display:none;position:absolute;inset:0;z-index:1;flex-direction:column;align-items:center;justify-content:space-between;padding:2.1rem 1rem 1.5rem;text-align:center}
+.cover.no-img .cover-fallback{display:flex}
+.cf-author{font-size:.58rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:rgba(212,175,55,.85)}
+.cf-mid{display:flex;flex-direction:column;gap:.5rem;align-items:center}
+.cf-title{font-family:var(--serif);color:#fff;font-size:1.05rem;line-height:1.32;letter-spacing:.02em}
+.cf-sub{font-family:var(--serif);font-style:italic;color:rgba(212,175,55,.9);font-size:.85rem}
+.cf-orn{color:var(--gold);font-size:.6rem;letter-spacing:.6em;padding-left:.6em}
+@keyframes shimmer{0%{transform:translateX(-120%)}60%,100%{transform:translateX(120%)}}
+
+/* ============ SCROLL REVEAL ============ */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+.reveal.d4{transition-delay:.32s}.reveal.d5{transition-delay:.4s}.reveal.d6{transition-delay:.48s}
+
+/* ============ HERO ============ */
+.hero{position:relative;display:flex;align-items:center;overflow:hidden;color:#E8E6DF;padding:4.5rem 0 5.5rem;min-height:min(94vh,900px);background:radial-gradient(1100px 520px at 88% -12%,rgba(22,78,145,.5),transparent 62%),radial-gradient(900px 620px at -12% 112%,rgba(22,78,145,.38),transparent 58%),var(--midnight)}
+.hero::before{content:"";position:absolute;inset:16px;border:1px solid rgba(212,175,55,.32);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:22px;border:1px solid rgba(212,175,55,.14);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1.22fr .88fr;gap:clamp(2.5rem,5vw,5rem);align-items:center;width:min(1180px,90%);margin:0 auto;position:relative;z-index:1}
+.hero-glasses{width:108px;height:auto;margin-bottom:1.6rem}
+.hero-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.5em;text-transform:uppercase;color:#93A0B4;margin-bottom:1.1rem}
+.hero h1{font-family:var(--serif);font-weight:600;text-transform:uppercase;color:#fff;font-size:clamp(2.3rem,5.4vw,4.1rem);line-height:1.08;letter-spacing:.13em}
+.hero-sub{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:clamp(1rem,2.1vw,1.3rem);line-height:1.55;margin-top:1.3rem;max-width:30ch}
+.hero-intro{margin-top:1.6rem;max-width:56ch;color:#C2C9D4;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.4rem}
+.scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:.55rem}
+.scroll-cue .cue-line{width:1px;height:46px;background:linear-gradient(var(--gold),transparent)}
+.scroll-cue .cue-dot{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);animation:cueDrop 2.4s ease-in-out infinite}
+@keyframes cueDrop{0%{transform:translateY(-4px) rotate(45deg);opacity:0}30%{opacity:1}100%{transform:translateY(38px) rotate(45deg);opacity:0}}
+.portrait{width:min(300px,88%);margin:0 auto;padding:11px;border:1px solid rgba(212,175,55,.6);background:rgba(255,255,255,.035);border-radius:180px 180px 4px 4px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.portrait-frame{position:relative;aspect-ratio:4/5;overflow:hidden;border:1px solid rgba(212,175,55,.32);border-radius:170px 170px 0 0;background:radial-gradient(420px 300px at 50% 15%,#16386B,#0A1F3F 75%)}
+.portrait-frame img{width:100%;height:100%;object-fit:cover}
+.portrait-fallback{display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;text-align:center;padding:1rem}
+.portrait.no-img .portrait-fallback{display:flex}
+.pf-mono{font-family:var(--serif);font-size:clamp(2.6rem,6vw,3.4rem);color:var(--gold);letter-spacing:.34em;padding-left:.34em;line-height:1}
+.pf-glasses{width:74px;opacity:.75}
+.pf-label{font-size:.6rem;font-weight:700;letter-spacing:.42em;text-transform:uppercase;color:#AEB7C4}
+.portrait figcaption{margin-top:1.05rem;text-align:center;font-size:.66rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
+.portrait--std{border-radius:4px;width:min(340px,100%)}
+.portrait--std .portrait-frame{border-radius:2px}
+@media (max-width:960px){
+  .hero-inner{grid-template-columns:1fr;text-align:center}
+  .hero-sub,.hero-intro{margin-left:auto;margin-right:auto}
+  .hero-glasses,.hero-actions{margin-left:auto;margin-right:auto;justify-content:center}
+  .hero::before{inset:10px}.hero::after{inset:15px}
+}
+
+/* ============ FEATURED BOOKS ============ */
+.featured-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:2.8rem}
+.featured-head .sec-head{margin:0;text-align:left}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3.4rem 2.4rem}
+.book-card{text-align:center;display:flex;flex-direction:column;align-items:center}
+.book-card .cover{width:min(225px,100%)}
+.book-card:hover .cover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(9,28,58,.3)}
+.book-genre{margin-top:1.5rem;font-size:.66rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-deep)}
+.book-title{font-family:var(--serif);font-size:1.28rem;line-height:1.3;color:var(--midnight);margin:.5rem 0 .6rem}
+.book-title a{color:inherit}
+.book-title a:hover{color:var(--sapphire)}
+.book-desc{font-size:.92rem;color:var(--slate);max-width:36ch;margin:0 auto 1.2rem}
+@media (max-width:1000px){.book-grid{grid-template-columns:repeat(2,1fr)}.featured-head{flex-direction:column;align-items:flex-start}}
+@media (max-width:600px){.book-grid{grid-template-columns:1fr}}
+
+/* ============ ABOUT PREVIEW ============ */
+.about-split{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(2.5rem,5vw,4.5rem);align-items:center}
+.about-copy p{margin-bottom:1.15rem;color:var(--slate);font-size:.98rem}
+.about-copy .lead-in{font-size:1.1rem;color:var(--ink);line-height:1.65}
+.facts{margin-top:1.8rem;padding:1.15rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts span{font-size:.66rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--midnight)}
+.facts i{color:var(--gold-deep);font-style:normal;margin:0 .85rem}
+@media (max-width:900px){.about-split{grid-template-columns:1fr}.about-split .portrait{margin:0 auto}}
+
+/* ============ SPOTLIGHT — THE HOME ============ */
+.spotlight{background:var(--cream);color:#3A3524;overflow:hidden}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.spot-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(2.5rem,5vw,4.5rem);align-items:center;position:relative}
+.sp-cover-wrap .cover{width:min(260px,100%);margin:0 auto;box-shadow:14px 14px 0 rgba(62,53,18,.14),0 22px 44px rgba(62,53,18,.28)}
+.sp-stamp{display:inline-block;border:1.5px solid #8F7420;color:#6E5913;font-family:"Courier New",Courier,monospace;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;padding:.55rem .95rem;margin-bottom:1.3rem}
+.sp-eyebrow{font-size:.68rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:#8F7420;margin-bottom:.7rem}
+.sp-title{font-family:var(--serif);font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.12;color:#2C2612;margin-bottom:1.2rem}
+.sp-title em{font-style:italic;color:#8F7420}
+.sp-copy{color:#5A5233;max-width:58ch;font-size:.98rem}
+.sp-themes{margin-top:1.2rem;font-size:.68rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#8F7420;line-height:2}
+.sp-quote{margin:1.9rem 0 0;padding:1.4rem 1.6rem;border-left:3px solid #C9A13B;background:rgba(201,161,59,.09);font-family:"Courier New",Courier,monospace;font-size:.85rem;line-height:1.9;color:#4A4222}
+.sp-quote .attr{display:block;margin-top:.8rem;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:#8F7420;font-family:var(--sans)}
+.sp-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
+@media (max-width:900px){.spot-grid{grid-template-columns:1fr}.sp-cover-wrap{order:-1}.sp-cover-wrap .cover{width:min(220px,80%)}}
+
+/* ============ LATEST — SURPRISES ============ */
+.latest-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.latest-year{font-family:var(--serif);font-weight:700;font-size:clamp(5rem,13vw,10rem);line-height:.9;color:rgba(212,175,55,.15);user-select:none}
+@supports (-webkit-text-stroke:1px red){.latest-year{color:transparent;-webkit-text-stroke:1px rgba(212,175,55,.5)}}
+.latest-quote{font-family:var(--serif);font-style:italic;font-size:clamp(1.15rem,2.4vw,1.5rem);color:#EDE7DA;line-height:1.55;max-width:46ch;margin:1.5rem 0 .4rem}
+.twelve{display:flex;gap:13px;margin:1.7rem 0 1.1rem}
+.twelve i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg);animation:pulse 3s ease-in-out infinite}
+.twelve i:nth-child(2n){animation-delay:.4s}
+.twelve i:nth-child(3n){animation-delay:.8s}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+.latest-note{font-size:.72rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#93A0B4}
+.latest-actions{margin-top:2.1rem}
+@media (max-width:820px){.latest-grid{grid-template-columns:1fr}.latest-year{margin:0 auto}}
+
+/* ============ REVIEWS PREVIEW ============ */
+.press-list{border-top:1px solid var(--line)}
+.press-item{display:grid;grid-template-columns:170px 1fr auto;gap:2rem;align-items:center;padding:2rem 0;border-bottom:1px solid var(--line)}
+.press-stars .stars{color:var(--gold);font-size:1.15rem;letter-spacing:.16em}
+.press-stars .off{color:#CBD0D8}
+.press-num{display:block;font-size:.66rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--slate);margin-top:.45rem}
+.press-pub{font-size:.68rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:.45rem}
+.press-book{font-family:var(--serif);font-size:1.22rem;color:var(--midnight);line-height:1.3}
+.press-headline{font-family:var(--serif);font-style:italic;font-size:1.02rem;color:var(--slate);margin-top:.35rem}
+.press-meta{font-size:.85rem;color:var(--slate);margin-top:.45rem}
+.press-note{margin-top:2.2rem;font-size:.88rem;color:var(--slate);text-align:center}
+.press-note a{font-weight:700;color:var(--gold-deep)}
+.press-note a:hover{color:var(--sapphire)}
+@media (max-width:860px){.press-item{grid-template-columns:1fr;gap:1rem}}
+
+/* ============ FINAL CTA ============ */
+.cta{background:radial-gradient(900px 460px at 50% -20%,rgba(22,78,145,.5),transparent 65%),var(--midnight);text-align:center;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:14px;border:1px solid rgba(212,175,55,.3);pointer-events:none}
+.cta-title{font-family:var(--serif);color:#fff;font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.2}
+.cta-copy{max-width:56ch;margin:1.4rem auto 0;color:#C2C9D4}
+.cta-actions{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2.4rem}
+
+/* ============ FOOTER ============ */
+.site-footer{background:var(--midnight);color:#C4CAD4;border-top:1px solid var(--line-gold);position:relative}
+.site-footer::after{content:"";position:absolute;top:4px;left:0;right:0;height:1px;background:var(--line-gold);opacity:.45}
+.footer-inner{display:grid;grid-template-columns:1.6fr 1fr 1.3fr;gap:3rem;width:min(1180px,90%);margin:0 auto;padding:4.2rem 0 3rem}
+.footer-name{font-family:var(--serif);color:#fff;font-size:1.45rem;letter-spacing:.05em}
+.footer-role{color:var(--gold);font-size:.62rem;font-weight:700;letter-spacing:.5em;text-transform:uppercase;margin-top:.35rem}
+.footer-desc{margin-top:1.1rem;font-size:.9rem;color:#9AA3B0;max-width:34ch;line-height:1.7}
+.footer-head{color:var(--gold);font-size:.68rem;font-weight:700;letter-spacing:.36em;text-transform:uppercase;margin-bottom:1.1rem}
+.footer-nav a{display:block;padding:.32rem 0;color:#C4CAD4;font-size:.9rem;transition:color .3s ease,padding-left .3s ease}
+.footer-nav a:hover{color:var(--gold);padding-left:6px}
+.footer-mail{display:inline-block;color:var(--gold);font-size:.92rem;border-bottom:1px solid rgba(212,175,55,.4);padding-bottom:2px;transition:border-color .3s ease,color .3s ease}
+.footer-mail:hover{color:#fff;border-color:#fff}
+.socials{display:flex;gap:.7rem;margin-top:1.5rem}
+.socials a{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line-gold);color:var(--gold);transition:all .3s ease}
+.socials a:hover{background:var(--gold);color:var(--midnight);transform:translateY(-4px)}
+.socials svg{width:16px;height:16px;fill:currentColor}
+.footer-store{display:inline-block;margin-top:1.1rem;font-size:.74rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#C4CAD4;transition:color .3s ease}
+.footer-store:hover{color:var(--gold)}
+.footer-bar{border-top:1px solid rgba(255,255,255,.08)}
+.footer-bar p{width:min(1180px,90%);margin:0 auto;padding:1.3rem 0;font-size:.76rem;letter-spacing:.14em;color:#8A93A2;text-align:center}
+@media (max-width:900px){.footer-inner{grid-template-columns:1fr 1fr;gap:2.4rem}.footer-brand{grid-column:1/-1}}
+@media (max-width:560px){.footer-inner{grid-template-columns:1fr}}
+
+/* ============ REDUCED MOTION ============ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body class="is-loading">
+<noscript>
+  <style>
+    #loader{display:none!important}
+    body.is-loading{overflow:auto}
+    main{opacity:1!important}
+    .reveal{opacity:1!important;transform:none!important}
+    .nav-toggle{display:none}
+    .nav-menu{display:block!important;position:static!important;opacity:1!important;visibility:visible!important;transform:none!important}
+    .dropdown{display:block!important;position:static!important;opacity:1!important;visibility:visible!important}
+  </style>
+</noscript>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- Branded loading screen -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <svg class="loader-glasses" viewBox="0 0 224 72" focusable="false" aria-hidden="true">
+      <circle class="g1" cx="56" cy="40" r="25" pathLength="100"/>
+      <circle class="g2" cx="168" cy="40" r="25" pathLength="100"/>
+      <path class="g3" d="M81 36 C 96 22 128 22 143 36" pathLength="100"/>
+      <line class="g4" x1="31" y1="36" x2="4" y2="27" pathLength="100"/>
+      <line class="g5" x1="193" y1="36" x2="220" y2="27" pathLength="100"/>
+    </svg>
+    <div class="loader-name">Frank&nbsp;R.&nbsp;Southers</div>
+    <div class="loader-rule"></div>
+    <div class="loader-tag">Author</div>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Frank R. Southers</span>
+      <span class="brand-tag">Author</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+    <div class="nav-menu" id="navMenu">
+      <ul class="nav-links">
+        <li><a class="nav-link is-active" href="index.html" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li class="has-dropdown" id="booksItem">
+          <button class="nav-link" id="dropBtn" type="button" aria-expanded="false" aria-controls="booksDropdown" aria-haspopup="true">
+            Books
+            <svg class="chev" width="9" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="dropdown" id="booksDropdown">
+            <li><a class="dd-all" href="books.html">The Complete Collection</a></li>
+            <li><a href="grievance-committee.html">The Grievance Committee—Book One</a></li>
+            <li><a href="serious-mistake.html">A Serious Mistake</a></li>
+            <li><a href="to-get-even.html">To Get Even, a Novel</a></li>
+            <li><a href="lawyer-magic.html">Lawyer Magic</a></li>
+            <li><a href="senator-white.html">Senator White</a></li>
+            <li><a href="escape-from-apartheid.html">Escape from Apartheid</a></li>
+            <li><a href="the-home.html">The Home, a novel</a></li>
+            <li><a href="lawyer-short-stories.html">Lawyer Short Stories</a></li>
+            <li><a href="more-lawyer-short-stories.html">More Lawyer Short Stories</a></li>
+            <li><a href="persons-of-interest.html">Persons of Interest</a></li>
+            <li><a href="puppy-dog-tales.html">Puppy Dog Tales</a></li>
+            <li><a href="surprises.html">Surprises</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="reviews.html">Reviews</a></li>
+        <li><a class="nav-link" href="news-events.html">News &amp; Events</a></li>
+        <li><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <svg class="glasses hero-glasses glint" viewBox="0 0 224 72" aria-hidden="true" focusable="false">
+          <circle cx="56" cy="40" r="25"/><circle cx="168" cy="40" r="25"/>
+          <path d="M81 36 C 96 22 128 22 143 36"/>
+          <line x1="31" y1="36" x2="4" y2="27"/><line x1="193" y1="36" x2="220" y2="27"/>
+        </svg>
+        <p class="hero-eyebrow">The Official Website Of</p>
+        <h1>Frank R. Southers</h1>
+        <p class="hero-sub">Author of Legal Thrillers, Historical Fiction, Drama and Short Stories</p>
+        <p class="hero-intro">Discover the stories of Frank R. Southers, an author whose writing draws upon decades of legal experience, human relationships, courtroom conflicts and the complexities of life.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="books.html">Explore the Books</a>
+          <a class="btn btn-outline" href="about.html">About the Author</a>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <!-- Author portrait: uses frank.png when supplied; an elegant monogram placeholder appears until then. -->
+        <figure class="portrait" id="heroPortrait">
+          <div class="portrait-frame">
+            <img src="frank.png" alt="Portrait of American author Frank R. Southers"
+                 onerror="this.onerror=null;var p=this.closest('.portrait');if(p){p.classList.add('no-img');}this.remove();">
+            <div class="portrait-fallback" aria-hidden="true">
+              <span class="pf-mono">FRS</span>
+              <svg class="pf-glasses" viewBox="0 0 224 72" aria-hidden="true" focusable="false">
+                <circle cx="56" cy="40" r="25"/><circle cx="168" cy="40" r="25"/>
+                <path d="M81 36 C 96 22 128 22 143 36"/>
+                <line x1="31" y1="36" x2="4" y2="27"/><line x1="193" y1="36" x2="220" y2="27"/>
+              </svg>
+              <span class="pf-label">Portrait To Come</span>
+            </div>
+          </div>
+          <figcaption>Frank R. Southers, Author</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">
+      <span class="cue-dot"></span><span class="cue-line"></span>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED BOOKS ===== -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="featured-head reveal">
+        <div class="sec-head left">
+          <p class="eyebrow">The Collection</p>
+          <h2 class="sec-title">Featured Books</h2>
+          <div class="gold-rule"><span class="diamond"></span></div>
+        </div>
+        <a class="btn-text" href="books.html">View the Complete Collection <span class="arr">&rarr;</span></a>
+      </div>
+      <div class="book-grid">
+
+        <article class="book-card reveal">
+          <a class="cover" href="grievance-committee.html" aria-label="The Grievance Committee—Book One">
+            <img src="The Grievance Committee (Book One).png" alt="Book cover of The Grievance Committee—Book One by Frank R. Southers"
+                 onload="var c=this.closest('.cover');if(c){c.classList.add('img-loaded');}"
+                 onerror="this.onerror=null;var c=this.closest('.cover');if(c){c.classList.add('no-img');}this.remove();">
+            <div class="cover-fallback" aria-hidden="true">
+              <span class="cf-author">Frank R. Southers</span>
+              <span class="cf-mid"><span class="cf-title">The Grievance Committee</span><em class="cf-sub">Book One</em></span>
+              <span class="cf-orn">&#9670;</span>
+            </div>
+          </a>
+          <p class="book-genre">Legal Thriller</p>
+          <h3 class="book-title"><a href="grievance-committee.html">The Grievance Committee—Book One</a></h3>
+          <p class="book-desc">A serial shoplifter accuses her court-appointed lawyer of tricking her into sexual relations with him—and a later jury trial involving a Catholic woman priest and a judge with something to hide complicates the story.</p>
+          <a class="btn-text" href="grievance-committee.html">View Book <span class="arr">&rarr;</span></a>
+        </article>
+
+        <article class="book-card reveal d1">
+          <a class="cover" href="serious-mistake.html" aria-label="A Serious Mistake">
+            <img src="A Serious Mistake.png" alt="Book cover of A Serious Mistake by Frank R. Southers"
+                 onload="var c=this.closest('.cover');if(c){c.classList.add('img-loaded');}"
+                 onerror="this.onerror=null;var c=this.closest('.cover');if(c){c.classList.add('no-img');}this.remove();">
+            <div class="cover-fallback" aria-hidden="true">
+              <span class="cf-author">Frank R. Southers</span>
+              <span class="cf-mid"><span class="cf-title">A Serious Mistake</span></span>
+              <span class="cf-orn">&#9670;</span>
+            </div>
+          </a>
+          <p class="book-genre">Legal Thriller</p>
+          <h3 class="book-title"><a href="serious-mistake.html">A Serious Mistake</a></h3>
+          <p class="book-desc">For Scott Lonnigan, his law practice and his service on the Grievance Committee are more than just a job—they are his life. But one serious mistake threatens his law licence, brands him a criminal, and leaves his future hanging in the balance.</p>
+          <a class="btn-text" href="serious-mistake.html">View Book <span class="arr">&rarr;</span></a>
+        </article>
+
+        <article class="book-card reveal d2">
+          <a class="cover" href="escape-from-apartheid.html" aria-label="Escape from Apartheid">
+            <img src="Escape from Apartheid.png" alt="Book cover of Escape from Apartheid by Frank R. Southers"
+                 onload="var c=this.closest('.cover');if(c){c.classList.add('img-loaded');}"
+                 onerror="this.onerror=null;var c=this.closest('.cover');if(c){c.classList.add('no-img');}this.remove();">
+            <div class="cover-fallback" aria-hidden="true">
+              <span class="cf-author">Frank R. Southers</span>
+              <span class="cf-mid"><span class="cf-title">Escape from Apartheid</span></span>
+              <span class="cf-orn">&#9670;</span>
+            </div>
+          </a>
+          <p class="book-genre">Historical Fiction</p>
+          <h3 class="book-title"><a href="escape-from-apartheid.html">Escape from Apartheid</a></h3>
+          <p class="book-desc">Five interconnected stories—of a runaway boy, a priest in the resistance, a South African parliamentarian, a premier and Nelson Mandela—woven into one journey out of apartheid.</p>
+          <a class="btn-text" href="escape-from-apartheid.html">View Book <span class="arr">&rarr;</span></a>
+        </article>
+
+        <article class="book-card reveal">
+          <a class="cover" href="the-home.html" aria-label="The Home, a novel">
+            <img src="The Home.png" alt="Book cover of The Home, a novel by Frank R. Southers"
+                 onload="var c=this.closest('.cover');if(c){c.classList.add('img-loaded');}"
+                 onerror="this.onerror=null;var c=this.closest('.cover');if(c){c.classList.add('no-img');}this.remove();">
+            <div class="cover-fallback" aria-hidden="true">
+              <span class="cf-author">Frank R. Southers</span>
+              <span class="cf-mid"><span class="cf-title">The Home</span><em class="cf-sub">a novel</em></span>
+              <span class="cf-orn">&#9670;</span>
+            </div>
+          </a>
+          <p class="book-genre">Drama</p>
+          <h3 class="book-title"><a href="the-home.html">The Home, a novel</a></h3>
+          <p class="book-desc">Thirteen-year-old Johnny Porter is stuck in an orphanage without a family, in a story set between May 1951 and July 1952—a drama of loneliness, poverty, belonging and emotional survival.</p>
+          <a class="btn-text" href="the-home.html">View Book <span class="arr">&rarr;</span></a>
+        </article>
+
+        <article class="book-card reveal d1">
+          <a class="cover" href="persons-of-interest.html" aria-label="Persons of Interest">
+            <img src="Persons of Interest.png" alt="Book cover of Persons of Interest by Frank R. Southers"
+                 onload="var c=this.closest('.cover');if(c){c.classList.add('img-loaded');}"
+                 onerror="this.onerror=null;var c=this.closest('.cover');if(c){c.classList.add('no-img');}this.remove();">
+            <div class="cover-fallback" aria-hidden="true">
+              <span class="cf-author">Frank R. Southers</span>
+              <span class="cf-mid"><span class="cf-title">Persons of Interest</span></span>
+              <span class="cf-orn">&#9670;</span>
+            </div>
+          </a>
+          <p class="book-genre">Murder Mystery</p>
+          <h3 class="book-title"><a href="persons-of-interest.html">Persons of Interest</a></h3>
+          <p class="book-desc">A murder mystery. The full reader-facing description will appear with the author's final approved wording.</p>
+          <a class="btn-text" href="persons-of-interest.html">View Book <span class="arr">&rarr;</span></a>
+        </article>
+
+        <article class="book-card reveal d2">
+          <a class="cover" href="surprises.html" aria-label="Surprises">
+            <img src="Surprises.png" alt="Book cover of Surprises by Frank R. Southers"
+                 onload="var c=this.closest('.cover');if(c){c.classList.add('img-loaded');}"
+                 onerror="this.onerror=null;var c=this.closest('.cover');if(c){c.classList.add('no-img');}this.remove();">
+            <div class="cover-fallback" aria-hidden="true">
+              <span class="cf-author">Frank R. Southers</span>
+              <span class="cf-mid"><span class="cf-title">Surprises</span></span>
+              <span class="cf-orn">&#9670;</span>
+            </div>
+          </a>
+          <p class="book-genre">Short Stories</p>
+          <h3 class="book-title"><a href="surprises.html">Surprises</a></h3>
+          <p class="book-desc">A collection of twelve different short stories—with a surprise waiting in each one. The author's latest book.</p>
+          <a class="btn-text" href="surprises.html">View Book <span class="arr">&rarr;</span></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT PREVIEW ===== -->
+  <section class="section section-paper">
+    <div class="container about-split">
+      <figure class="portrait portrait--std reveal">
+        <div class="portrait-frame">
+          <img src="frank.png" alt="Portrait of American author Frank R. Southers"
+               onerror="this.onerror=null;var p=this.closest('.portrait');if(p){p.classList.add('no-img');}this.remove();">
+          <div class="portrait-fallback" aria-hidden="true">
+            <span class="pf-mono">FRS</span>
+            <span class="pf-label">Portrait To Come</span>
+          </div>
+        </div>
+        <figcaption>Frank R. Southers, Author</figcaption>
+      </figure>
+      <div class="about-copy reveal d1">
+        <p class="eyebrow">The Author</p>
+        <h2 class="sec-title">A Life in Law and Letters</h2>
+        <div class="gold-rule" style="justify-content:flex-start"><span class="diamond"></span></div>
+        <p class="lead-in">Frank R. Southers is a lawyer and author who previously worked as a trial lawyer. His legal career included extensive courtroom experience, professional service and legal education. Although he is no longer practising law or trying cases, his legal background continues to inform and enrich his writing.</p>
+        <p>Born in San Antonio, Texas, Frank earned a Bachelor of Arts degree in English and graduated from St. Mary's Law School at the age of twenty-two. His path ran through more than fifty jury trials, twenty years of teaching law, and ten years on the San Antonio Grievance Committee—six of them as Chairperson.</p>
+        <div class="facts">
+          <span>Twelve Books</span><i>&middot;</i><span>Fifty-Plus Jury Trials</span><i>&middot;</i><span>Twenty Years Teaching Law</span><i>&middot;</i><span>Ten Years on the Grievance Committee</span>
+        </div>
+        <div style="margin-top:2rem"><a class="btn btn-ink" href="about.html">Read the Full Story</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED SPOTLIGHT — THE HOME ===== -->
+  <section class="section spotlight">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="container spot-grid">
+      <div class="sp-cover-wrap reveal">
+        <a class="cover" href="the-home.html" aria-label="The Home, a novel">
+          <img src="The%20Home.png" alt="Book cover of The Home, a novel by Frank R. Southers"
+               onload="var c=this.closest('.cover');if(c){c.classList.add('img-loaded');}"
+               onerror="this.onerror=null;var c=this.closest('.cover');if(c){c.classList.add('no-img');}this.remove();">
+          <div class="cover-fallback" aria-hidden="true">
+            <span class="cf-author">Frank R. Southers</span>
+            <span class="cf-mid"><span class="cf-title">The Home</span><em class="cf-sub">a novel</em></span>
+            <span class="cf-orn">&#9670;</span>
+          </div>
+        </a>
+      </div>
+      <div class="sp-text reveal d1">
+        <p class="sp-stamp">Historical Setting &mdash; May 1951 to July 1952</p>
+        <p class="sp-eyebrow">Featured Book Spotlight</p>
+        <h2 class="sp-title">The Home, <em>a novel</em></h2>
+        <p class="sp-copy">Thirteen-year-old Johnny Porter is stuck in an orphanage without a family. His father, probably dying of cancer, is entering a nursing home—and is fearful of leaving Johnny to live with his mother, Mary Anthony, and her current dope-dealing lover. Between May 1951 and July 1952, Johnny must find his way through loneliness, poverty and institutional life toward something like freedom.</p>
+        <p class="sp-themes">Loneliness &middot; Poverty &middot; Belonging &middot; Family &middot; Childhood &middot; Institutional Life &middot; Freedom &middot; Emotional Survival</p>
+        <blockquote class="sp-quote">&ldquo;My father, probably dying of cancer, told me that he's going in a nursing home and he's very fearful for me to live with my mother and her current dope-dealing lover. He's keeping all of his plans secret from my mother.&rdquo;
+          <span class="attr">&mdash; The Home, a novel &middot; Page 1</span>
+        </blockquote>
+        <div class="sp-actions">
+          <a class="btn btn-ink" href="the-home.html">Discover the Story</a>
+          <a class="btn btn-line" href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener">Buy on Amazon</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LATEST BOOK — SURPRISES ===== -->
+  <section class="section section-dark">
+    <div class="container latest-grid">
+      <div class="latest-year reveal" aria-hidden="true">2026</div>
+      <div class="latest-body reveal d1">
+        <p class="eyebrow">The Latest Book</p>
+        <h2 class="sec-title">Surprises</h2>
+        <div class="gold-rule" style="justify-content:flex-start"><span class="diamond"></span></div>
+        <blockquote class="latest-quote">&ldquo;His latest book is a collection of twelve different short stories, with a surprise in each story.&rdquo;</blockquote>
+        <div class="twelve" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <p class="latest-note">Twelve Stories &middot; Twelve Surprises &middot; Published 2026</p>
+        <div class="latest-actions"><a class="btn btn-gold" href="surprises.html">Explore Surprises</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS PREVIEW ===== -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Critical Reception</p>
+        <h2 class="sec-title">Reviews of Frank's Work</h2>
+        <div class="gold-rule"><span class="diamond"></span></div>
+      </div>
+      <div class="press-list">
+
+        <article class="press-item reveal">
+          <div class="press-stars">
+            <span class="stars" role="img" aria-label="Rated 3 out of 5 stars">&#9733;&#9733;&#9733;<span class="off">&#9734;&#9734;</span></span>
+            <span class="press-num">3 / 5 Stars</span>
+          </div>
+          <div class="press-main">
+            <p class="press-pub">Foreword Reviews &middot; Clarion Reviews</p>
+            <h3 class="press-book">The Grievance Committee—Book One</h3>
+            <p class="press-meta">Reviewed by Jill Allen &middot; July 9, 2012</p>
+          </div>
+          <a class="btn-text" href="https://www.forewordreviews.com/reviews/the-grievance-committee-book-one/" target="_blank" rel="noopener">Read Full Review <span class="arr">&#8599;</span></a>
+        </article>
+
+        <article class="press-item reveal d1">
+          <div class="press-stars">
+            <span class="stars" role="img" aria-label="Rated 5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="press-num">Five Stars</span>
+          </div>
+          <div class="press-main">
+            <p class="press-pub">Author Geri Ahearn's Book Reviews</p>
+            <h3 class="press-book">The Grievance Committee—Book One</h3>
+            <p class="press-headline">&ldquo;A Dramatic, Intense Legal Thriller!&rdquo;</p>
+            <p class="press-meta">Reviewed by Geri Ahearn &middot; February 19, 2013</p>
+          </div>
+          <a class="btn-text" href="https://authorgeriahearnsbookreviews.blogspot.com/2013/02/5-star-reviewthe-grievance-committee.html" target="_blank" rel="noopener">Read the Full Review <span class="arr">&#8599;</span></a>
+        </article>
+
+        <article class="press-item reveal d2">
+          <div class="press-stars">
+            <span class="stars" role="img" aria-label="Rated 3 out of 4 stars">&#9733;&#9733;&#9733;<span class="off">&#9734;</span></span>
+            <span class="press-num">3 / 4 Stars</span>
+          </div>
+          <div class="press-main">
+            <p class="press-pub">OnlineBookClub</p>
+            <h3 class="press-book">The Home, a novel</h3>
+            <p class="press-meta">Reviewed by Julehart1 &middot; November 20, 2019</p>
+          </div>
+          <a class="btn-text" href="https://forums.onlinebookclub.org/viewtopic.php?t=125267" target="_blank" rel="noopener">Read the OnlineBookClub Review <span class="arr">&#8599;</span></a>
+        </article>
+
+      </div>
+      <p class="press-note reveal">All reviews above are authentic external reviews, shown with their accurate ratings. <a href="reviews.html">See all reviews &rarr;</a></p>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CALL TO ACTION ===== -->
+  <section class="section cta">
+    <div class="container">
+      <p class="eyebrow reveal">Begin the Story</p>
+      <h2 class="cta-title reveal d1">Every Great Story Starts With a Page Turned</h2>
+      <div class="gold-rule reveal d2"><span class="diamond"></span></div>
+      <p class="cta-copy reveal d3">Explore twelve books of legal thrillers, historical fiction, drama and short stories—or write to Frank directly about his work, or to enquire about signed copies.</p>
+      <div class="cta-actions reveal d4">
+        <a class="btn btn-gold" href="books.html">Explore the Books</a>
+        <a class="btn btn-outline" href="contact.html">Contact the Author</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="footer-name">Frank R. Southers</p>
+      <p class="footer-role">Author</p>
+      <p class="footer-desc">Legal thrillers, historical fiction, drama and short stories from an American author with decades of legal experience.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <p class="footer-head">Explore</p>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="news-events.html">News &amp; Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="footer-contact">
+      <p class="footer-head">Contact</p>
+      <a class="footer-mail" href="mailto:southersbooks@gmail.com">southersbooks@gmail.com</a>
+      <div class="socials">
+        <!-- EDITABLE PLACEHOLDER: replace https://www.facebook.com/ with Frank's official Facebook profile URL when supplied. -->
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Frank R. Southers on Facebook (profile link pending)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <!-- EDITABLE PLACEHOLDER: replace https://www.tiktok.com/ with Frank's official TikTok profile URL when supplied. -->
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="Frank R. Southers on TikTok (profile link pending)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        </a>
+        <!-- EDITABLE PLACEHOLDER: replace https://x.com/ with Frank's official X (formerly Twitter) profile URL when supplied. -->
+        <a href="https://x.com/" target="_blank" rel="noopener" aria-label="Frank R. Southers on X, formerly Twitter (profile link pending)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+        </a>
+      </div>
+      <!-- Official Amazon Author Store — verified URL -->
+      <a class="footer-store" href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener">Amazon Author Store &#8599;</a>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <p>&copy; 2026 Frank R. Southers. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Branded loading screen (with failsafe) ---------- */
+  var loader = document.getElementById('loader');
+  var loaderDone = false;
+  var revealStarted = false;
+
+  function initReveal() {
+    if (revealStarted) return;
+    revealStarted = true;
+    var els = document.querySelectorAll('.reveal');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      Array.prototype.forEach.call(els, function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    Array.prototype.forEach.call(els, function (el) { io.observe(el); });
+  }
+
+  function hideLoader() {
+    if (loaderDone) return;
+    loaderDone = true;
+    document.body.classList.remove('is-loading');
+    document.body.classList.add('page-ready');
+    if (loader) {
+      loader.classList.add('done');
+      setTimeout(function () { if (loader.parentNode) loader.parentNode.removeChild(loader); }, 900);
+    }
+    initReveal();
+  }
+
+  if (!loader) {
+    document.body.classList.remove('is-loading');
+    document.body.classList.add('page-ready');
+    initReveal();
+  } else {
+    if (document.readyState === 'complete') { setTimeout(hideLoader, 1100); }
+    else { window.addEventListener('load', function () { setTimeout(hideLoader, 900); }); }
+    setTimeout(hideLoader, 3500); /* absolute failsafe — visitors are never stuck */
+  }
+
+  /* ---------- Header scroll state ---------- */
+  var header = document.getElementById('siteHeader');
+  function onScroll() { if (header) header.classList.toggle('scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Mobile menu ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  function closeMenu() {
+    if (navMenu && navMenu.classList.contains('open')) {
+      navMenu.classList.remove('open');
+      document.body.classList.remove('menu-open');
+    }
+    if (navToggle && navToggle.getAttribute('aria-expanded') === 'true') {
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Open menu');
+    }
+  }
+  if (navToggle && navMenu) {
+    navToggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = navMenu.classList.toggle('open');
+      document.body.classList.toggle('menu-open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+  }
+
+  /* ---------- Books dropdown ---------- */
+  var dropBtn = document.getElementById('dropBtn');
+  var dropItem = document.getElementById('booksItem');
+  function closeDrop() {
+    if (!dropItem || !dropBtn) return;
+    dropItem.classList.remove('open');
+    dropBtn.setAttribute('aria-expanded', 'false');
+  }
+  if (dropBtn && dropItem) {
+    dropBtn.addEventListener('click', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      var open = dropItem.classList.toggle('open');
+      dropBtn.setAttribute('aria-expanded', String(open));
+    });
+    dropItem.addEventListener('mouseenter', function () {
+      if (window.matchMedia('(min-width:1081px)').matches && !dropItem.classList.contains('open')) {
+        dropItem.classList.add('open');
+        dropBtn.setAttribute('aria-expanded', 'true');
+      }
+    });
+    dropItem.addEventListener('mouseleave', closeDrop);
+  }
+
+  document.addEventListener('click', function (e) {
+    if (header && !header.contains(e.target)) { closeDrop(); closeMenu(); }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeDrop(); closeMenu();
+      if (document.activeElement === navToggle) navToggle.focus();
+    }
+  });
+})();
+</script>
+</body>
+</html>

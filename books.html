@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books by Frank R. Southers | The Complete Collection of Twelve Books</title>
+<meta name="description" content="The complete collection of twelve books by Frank R. Southers — legal thrillers, historical fiction, drama, murder mystery and short-story collections. Available on Amazon in paperback and Kindle.">
+<meta name="author" content="Frank R. Southers">
+<meta property="og:title" content="Books by Frank R. Southers — Complete Collection">
+<meta property="og:description" content="Twelve books: legal thrillers, historical fiction, drama, murder mystery and short stories. All available on Amazon.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============ FRANK R. SOUTHERS — BOOKS ============ */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --midnight:#091C3A;--midnight-2:#0D2547;--sapphire:#164E91;--gold:#D4AF37;--gold-soft:#E6CE85;
+  --white:#FFFFFF;--ink:#1A2436;--slate:#4A5568;--slate-soft:#6B7280;--line:#E3E0D6;--cream:#FAF7F0;
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Lato','Segoe UI',Helvetica,Arial,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.75;overflow-x:hidden;opacity:0;transition:opacity .7s ease}
+body.loaded{opacity:1}
+img{max-width:100%;display:block}
+a{color:var(--sapphire);text-decoration:none;transition:color .25s}
+a:hover{color:var(--gold)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.25}
+::selection{background:var(--gold);color:var(--midnight)}
+
+/* Loading screen */
+#loader{position:fixed;inset:0;z-index:9999;background:var(--midnight);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;transition:opacity .7s ease,visibility .7s}
+#loader.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader-rule{width:46px;height:1px;background:var(--gold);opacity:.85}
+.loader-name{font-family:var(--serif);font-size:clamp(1.4rem,4vw,2.2rem);letter-spacing:.22em;color:var(--white);text-align:center;padding:0 1rem;font-weight:600}
+.loader-role{font-family:var(--sans);font-weight:700;font-size:.68rem;letter-spacing:.55em;color:var(--gold);text-transform:uppercase;padding-left:.55em}
+.loader-bar{width:150px;height:2px;background:rgba(212,175,55,.18);overflow:hidden;margin-top:.6rem}
+.loader-bar i{display:block;height:100%;width:40%;background:var(--gold);animation:loadSlide 1.2s ease-in-out infinite}
+@keyframes loadSlide{0%{transform:translateX(-110%)}100%{transform:translateX(400%)}}
+
+/* Header / nav */
+header.site-header{position:fixed;top:0;left:0;right:0;z-index:900;background:var(--midnight);border-bottom:1px solid rgba(212,175,55,.35);transition:box-shadow .3s,background .3s}
+header.site-header.scrolled{box-shadow:0 6px 24px rgba(0,0,0,.35);background:rgba(9,28,58,.97)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;min-height:76px}
+.wordmark{display:flex;align-items:baseline;gap:.65rem;text-decoration:none}
+.wordmark:hover{color:inherit}
+.wm-name{font-family:var(--serif);font-size:1.3rem;font-weight:600;color:var(--white);letter-spacing:.03em;white-space:nowrap}
+.wm-div{width:1px;height:1.05rem;background:var(--gold);align-self:center}
+.wm-role{font-size:.62rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);padding-left:.1em}
+nav.main-nav ul{list-style:none;display:flex;align-items:center;gap:.35rem}
+nav.main-nav a,nav.main-nav button{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.82);background:none;border:none;cursor:pointer;padding:.65rem .8rem;position:relative}
+nav.main-nav a:hover,nav.main-nav button:hover{color:var(--gold-soft)}
+nav.main-nav a::after,nav.main-nav button::after{content:"";position:absolute;left:.8rem;right:.8rem;bottom:.35rem;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .28s ease}
+nav.main-nav a:hover::after,nav.main-nav button:hover::after{transform:scaleX(1)}
+nav.main-nav a.current{color:var(--gold)}
+nav.main-nav a.current::after{transform:scaleX(1)}
+.has-drop{position:relative}
+.drop-panel{position:absolute;top:100%;left:50%;transform:translateX(-50%) translateY(8px);background:var(--midnight-2);border:1px solid rgba(212,175,55,.4);border-top:2px solid var(--gold);min-width:560px;padding:1.4rem 1.6rem;opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;display:grid;grid-template-columns:1fr 1fr;gap:.15rem 2rem}
+.has-drop:hover .drop-panel,.has-drop.open .drop-panel,.has-drop:focus-within .drop-panel{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.drop-panel a{display:block;font-size:.78rem;font-weight:400;letter-spacing:.02em;text-transform:none;color:rgba(255,255,255,.88);padding:.42rem .5rem;border-bottom:1px solid rgba(255,255,255,.05);font-family:var(--serif)}
+.drop-panel a:hover{color:var(--gold-soft);background:rgba(212,175,55,.07)}
+.drop-panel a::after{display:none}
+.drop-all{grid-column:1/-1;margin-top:.9rem;text-align:center;border:1px solid var(--gold);color:var(--gold);font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;padding:.7rem}
+.drop-all:hover{background:var(--gold);color:var(--midnight)}
+.burger{display:none;flex-direction:column;gap:6px;background:none;border:none;cursor:pointer;padding:.6rem;z-index:960}
+.burger span{display:block;width:26px;height:2px;background:var(--gold);transition:transform .3s,opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mobile-nav{position:fixed;inset:0;z-index:950;background:var(--midnight);display:flex;align-items:flex-start;overflow-y:auto;padding:6.5rem 2rem 3rem;transform:translateX(100%);transition:transform .4s ease;visibility:hidden}
+.mobile-nav.open{transform:translateX(0);visibility:visible}
+.mobile-nav ul{list-style:none;width:100%}
+.mobile-nav .mn-link{display:block;font-family:var(--sans);font-size:.95rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.9);padding:.95rem 0;border-bottom:1px solid rgba(212,175,55,.22)}
+.mobile-nav .mn-link.current{color:var(--gold)}
+.mn-group-btn{width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(212,175,55,.22);color:rgba(255,255,255,.9);font-family:var(--sans);font-size:.95rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:.95rem 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.mn-sub{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.mn-sub.open{max-height:640px}
+.mn-sub a{display:block;font-family:var(--serif);font-size:.92rem;color:rgba(255,255,255,.78);padding:.5rem 0 .5rem 1rem;border-bottom:1px solid rgba(255,255,255,.06)}
+.mn-sub a:hover{color:var(--gold-soft)}
+body.no-scroll{overflow:hidden}
+
+/* Shared */
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--sapphire);padding-left:.4em;margin-bottom:1rem}
+.dark .eyebrow{color:var(--gold)}
+.section{padding:6rem 2rem}
+.section-inner{max-width:1160px;margin:0 auto}
+.ornament{display:flex;align-items:center;justify-content:center;gap:.8rem;margin:1.6rem auto}
+.orn-line{width:70px;height:1px;background:var(--gold)}
+.orn-diamond{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+h2.section-title{font-size:clamp(1.9rem,3.6vw,2.7rem);text-align:center;color:var(--midnight)}
+.dark h2.section-title{color:var(--white)}
+.section-lede{max-width:680px;margin:1.1rem auto 0;text-align:center;color:var(--slate);font-size:1.02rem}
+.btn{display:inline-block;font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;padding:1rem 2.1rem;border:1px solid var(--gold);cursor:pointer;transition:all .3s ease;text-align:center}
+.btn-gold{background:var(--gold);color:var(--midnight)}
+.btn-gold:hover{background:var(--gold-soft);border-color:var(--gold-soft);color:var(--midnight);transform:translateY(-2px);box-shadow:0 10px 22px rgba(212,175,55,.28)}
+.btn-outline-ink{background:transparent;color:var(--midnight);border-color:var(--midnight)}
+.btn-outline-ink:hover{background:var(--midnight);color:var(--white);border-color:var(--midnight)}
+.btn-outline-gold{background:transparent;color:var(--gold)}
+.btn-outline-gold:hover{background:var(--gold);color:var(--midnight)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Page hero */
+.page-hero{background:var(--midnight);color:var(--white);padding:9.5rem 2rem 6.5rem;text-align:center;position:relative;overflow:hidden}
+.page-hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(212,175,55,.045) 0 1px,transparent 1px 14px)}
+.page-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.page-hero .ph-inner{position:relative;max-width:820px;margin:0 auto}
+.page-hero .eyebrow{color:var(--gold)}
+.page-hero h1{font-size:clamp(2.3rem,5vw,3.6rem);color:var(--white)}
+.page-hero p{color:rgba(255,255,255,.78);margin-top:1.2rem;max-width:60ch;margin-left:auto;margin-right:auto;font-weight:300}
+.format-chips{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:2rem}
+.format-chips span{font-size:.66rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;border:1px solid rgba(212,175,55,.55);color:var(--gold-soft);padding:.5rem 1.1rem}
+
+/* Series banner */
+.series-banner{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.6rem 2rem;text-align:center;font-size:.95rem;color:var(--slate)}
+.series-banner strong{color:var(--midnight)}
+
+/* Catalogue */
+.catalogue{margin-top:3.6rem;list-style:none;counter-reset:none}
+.cat-row{display:grid;grid-template-columns:130px 190px 1fr;gap:2.4rem;align-items:start;padding:2.8rem 0;border-bottom:1px solid var(--line);position:relative;transition:background .3s}
+.cat-row:first-child{border-top:1px solid var(--line)}
+.cat-row:hover{background:var(--cream)}
+.cat-num{text-align:right}
+.cat-num .yr{font-family:var(--serif);font-size:1.7rem;font-weight:600;color:var(--gold);line-height:1}
+.cat-num .ord{display:block;font-size:.62rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--slate-soft);margin-top:.5rem}
+.cover{position:relative;aspect-ratio:2/3;background:#EFECE4;overflow:hidden;box-shadow:0 12px 26px rgba(9,28,58,.18)}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(0,0,0,.04) 25%,rgba(255,255,255,.55) 45%,rgba(0,0,0,.04) 65%);background-size:220% 100%;animation:shimmer 1.7s linear infinite}
+.cover.done::before{display:none}
+@keyframes shimmer{0%{background-position:130% 0}100%{background-position:-90% 0}}
+.cover img{width:100%;height:100%;object-fit:cover;animation:coverIn .7s ease}
+@keyframes coverIn{from{opacity:0}to{opacity:1}}
+.cover-fallback{display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:space-between;background:var(--midnight);color:var(--white);padding:1.2rem .8rem;text-align:center;border:1px solid rgba(212,175,55,.5);box-shadow:inset 0 0 0 5px var(--midnight),inset 0 0 0 6px rgba(212,175,55,.55)}
+.cover.no-cover .cover-fallback{display:flex}
+.cf-author{font-size:.52rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.cf-title{font-family:var(--serif);font-size:.98rem;font-weight:600;line-height:1.3}
+.cf-rule{width:30px;height:1px;background:var(--gold);margin:.5rem auto}
+.cf-sub{font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75);font-weight:700}
+.cat-body h3{font-size:1.5rem;color:var(--midnight);line-height:1.3}
+.cat-body h3 .dash{color:var(--gold)}
+.cat-meta{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:.9rem;align-items:baseline}
+.cat-genre{font-size:.64rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--sapphire);border:1px solid rgba(22,78,145,.35);padding:.35rem .85rem;align-self:center}
+.cat-isbn{font-size:.78rem;color:var(--slate-soft)}
+.cat-desc{color:var(--slate);margin-top:1.1rem;max-width:66ch;font-size:.96rem}
+.cat-desc .pending{font-style:italic;color:var(--slate-soft)}
+.cat-extra{font-size:.82rem;color:var(--slate-soft);margin-top:.8rem}
+.cat-btns{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.cat-btns .btn{font-size:.68rem;padding:.85rem 1.6rem}
+.cat-btns .detail-btn{border-color:var(--midnight);color:var(--midnight)}
+.cat-btns .detail-btn:hover{background:var(--midnight);color:var(--white)}
+.new-flag{display:inline-block;background:var(--gold);color:var(--midnight);font-size:.58rem;font-weight:900;letter-spacing:.26em;text-transform:uppercase;padding:.4rem .8rem;vertical-align:middle;margin-left:.8rem;transform:translateY(-2px)}
+
+/* Purchase section */
+.purchase{background:var(--midnight);color:var(--white);position:relative;overflow:hidden}
+.purchase::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(22,78,145,.5),transparent 55%)}
+.purchase .section-inner{position:relative;display:grid;grid-template-columns:1.3fr .9fr;gap:4rem;align-items:center}
+.purchase h2{color:var(--white);font-size:clamp(1.8rem,3.4vw,2.5rem);text-align:left}
+.purchase .eyebrow{color:var(--gold)}
+.purchase p{color:rgba(255,255,255,.8);margin-top:1.1rem;font-weight:300}
+.purchase .btn-row{margin-top:2.2rem;display:flex;gap:1rem;flex-wrap:wrap}
+.terms{border:1px solid rgba(212,175,55,.4);padding:2rem 2rem;background:rgba(13,37,71,.5)}
+.terms h3{font-size:1.1rem;color:var(--gold-soft);margin-bottom:1rem}
+.terms ul{list:none;list-style:none}
+.terms li{padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:.92rem;color:rgba(255,255,255,.82)}
+.terms li:last-child{border-bottom:none}
+.terms li::before{content:"◆";color:var(--gold);font-size:.6rem;margin-right:.8rem;vertical-align:2px}
+
+/* Footer */
+footer.site-footer{background:var(--midnight);color:rgba(255,255,255,.75);border-top:2px solid var(--gold)}
+.footer-inner{max-width:1160px;margin:0 auto;padding:4.5rem 2rem 0;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem}
+.f-brand .wm-name{font-size:1.5rem}
+.f-brand p{font-size:.9rem;margin-top:1.1rem;max-width:32ch;color:rgba(255,255,255,.6);font-weight:300}
+.f-col h3{font-size:.72rem;font-family:var(--sans);font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:1.3rem}
+.f-col ul{list-style:none}
+.f-col a{display:block;color:rgba(255,255,255,.72);font-size:.92rem;padding:.32rem 0;transition:color .25s,padding-left .25s}
+.f-col a:hover{color:var(--gold-soft);padding-left:.4rem}
+.f-email{color:var(--gold-soft)}
+.f-email:hover{color:var(--gold)}
+.social-row{display:flex;gap:.9rem;margin-top:1.4rem}
+.social-row a{width:42px;height:42px;border:1px solid rgba(212,175,55,.5);display:flex;align-items:center;justify-content:center;color:var(--gold);padding:0;transition:all .3s}
+.social-row a:hover{background:var(--gold);color:var(--midnight);transform:translateY(-3px)}
+.social-row svg{width:18px;height:18px;fill:currentColor}
+.f-amazon{margin-top:1.6rem;display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:.75rem 1.2rem}
+.f-amazon:hover{background:var(--gold);color:var(--midnight)}
+.footer-bottom{max-width:1160px;margin:3.5rem auto 0;padding:1.6rem 2rem;border-top:1px solid rgba(212,175,55,.25);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.78rem;color:rgba(255,255,255,.5)}
+.footer-bottom .sig{font-family:var(--serif);font-style:italic;color:var(--gold-soft)}
+
+@media(max-width:1024px){
+  .cat-row{grid-template-columns:96px 150px 1fr;gap:1.8rem}
+  .purchase .section-inner{grid-template-columns:1fr;gap:2.6rem}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media(max-width:880px){
+  nav.main-nav{display:none}
+  .burger{display:flex}
+  .page-hero{padding:8rem 1.5rem 5rem}
+  .section{padding:4.5rem 1.25rem}
+  .drop-panel{display:none}
+  .cat-row{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0}
+  .cat-num{text-align:left;display:flex;align-items:baseline;gap:1rem}
+  .cat-num .ord{margin-top:0}
+  .cat-row .cover{max-width:230px}
+}
+@media(max-width:600px){
+  .footer-inner{grid-template-columns:1fr}
+  .wm-name{font-size:1.05rem}
+  .btn{padding:.9rem 1.2rem}
+  .footer-bottom{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  body{opacity:1}
+  .reveal{opacity:1;transform:none}
+  .cover::before{display:none}
+}
+</style>
+</head>
+<body data-page="books">
+
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-rule"></div>
+  <div class="loader-name">FRANK R. SOUTHERS</div>
+  <div class="loader-role">Author</div>
+  <div class="loader-bar"><i></i></div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="nav-inner">
+    <a href="index.html" class="wordmark" aria-label="Frank R. Southers, Author — Home">
+      <span class="wm-name">Frank R. Southers</span>
+      <span class="wm-div"></span>
+      <span class="wm-role">Author</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html" data-nav="index">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li class="has-drop" id="booksDrop">
+          <button id="dropBtn" aria-expanded="false" aria-controls="dropPanel">Books</button>
+          <div class="drop-panel" id="dropPanel">
+            <a href="grievance-committee.html">The Grievance Committee—Book One</a>
+            <a href="serious-mistake.html">A Serious Mistake</a>
+            <a href="to-get-even.html">To Get Even, a Novel</a>
+            <a href="lawyer-magic.html">Lawyer Magic</a>
+            <a href="senator-white.html">Senator White</a>
+            <a href="escape-from-apartheid.html">Escape from Apartheid</a>
+            <a href="the-home.html">The Home, a novel</a>
+            <a href="lawyer-short-stories.html">Lawyer Short Stories</a>
+            <a href="more-lawyer-short-stories.html">More Lawyer Short Stories</a>
+            <a href="persons-of-interest.html">Persons of Interest</a>
+            <a href="puppy-dog-tales.html">Puppy Dog Tales</a>
+            <a href="surprises.html">Surprises</a>
+            <a href="books.html" class="drop-all">View Complete Collection</a>
+          </div>
+        </li>
+        <li><a href="reviews.html" data-nav="reviews">Reviews</a></li>
+        <li><a href="news-events.html" data-nav="news">News &amp; Events</a></li>
+        <li><a href="faq.html" data-nav="faq">FAQ</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <ul>
+    <li><a href="index.html" class="mn-link" data-nav="index">Home</a></li>
+    <li><a href="about.html" class="mn-link" data-nav="about">About</a></li>
+    <li>
+      <button class="mn-group-btn" id="mnBooksBtn" aria-expanded="false" aria-controls="mnBooks">Books
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="#D4AF37" stroke-width="1.6"/></svg>
+      </button>
+      <div class="mn-sub" id="mnBooks">
+        <a href="grievance-committee.html">The Grievance Committee—Book One</a>
+        <a href="serious-mistake.html">A Serious Mistake</a>
+        <a href="to-get-even.html">To Get Even, a Novel</a>
+        <a href="lawyer-magic.html">Lawyer Magic</a>
+        <a href="senator-white.html">Senator White</a>
+        <a href="escape-from-apartheid.html">Escape from Apartheid</a>
+        <a href="the-home.html">The Home, a novel</a>
+        <a href="lawyer-short-stories.html">Lawyer Short Stories</a>
+        <a href="more-lawyer-short-stories.html">More Lawyer Short Stories</a>
+        <a href="persons-of-interest.html">Persons of Interest</a>
+        <a href="puppy-dog-tales.html">Puppy Dog Tales</a>
+        <a href="surprises.html">Surprises</a>
+        <a href="books.html" style="color:#D4AF37;font-weight:700">View Complete Collection →</a>
+      </div>
+    </li>
+    <li><a href="reviews.html" class="mn-link" data-nav="reviews">Reviews</a></li>
+    <li><a href="news-events.html" class="mn-link" data-nav="news">News &amp; Events</a></li>
+    <li><a href="faq.html" class="mn-link" data-nav="faq">FAQ</a></li>
+    <li><a href="contact.html" class="mn-link" data-nav="contact">Contact</a></li>
+  </ul>
+</div>
+
+<main>
+<!-- Page hero -->
+<section class="page-hero">
+  <div class="ph-inner">
+    <p class="eyebrow">The Complete Collection</p>
+    <h1>Books by Frank R. Southers</h1>
+    <p>Twelve books spanning legal thrillers, historical fiction, drama, murder mystery and short-story collections — drawn from a lifetime of law, history and human observation.</p>
+    <div class="format-chips">
+      <span>English</span><span>Paperback</span><span>Kindle</span><span>All on Amazon</span>
+    </div>
+  </div>
+</section>
+
+<div class="series-banner">
+  <strong>The first five books form a legal-thriller series</strong> and are best read in publication order, beginning with <em>The Grievance Committee—Book One</em>.
+</div>
+
+<!-- Catalogue -->
+<section class="section">
+  <div class="section-inner">
+    <p class="eyebrow reveal" style="text-align:center">Backlist Catalogue</p>
+    <h2 class="section-title reveal">Twelve Books, 2011–2026</h2>
+    <div class="ornament reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+
+    <ol class="catalogue">
+
+      <!-- 1. The Grievance Committee—Book One -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2011</span><span class="ord">Book I</span></div>
+        <div class="cover">
+          <img src="The Grievance Committee (Book%20One).png" alt="Book cover of The Grievance Committee—Book One by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">The Grievance Committee</div><div class="cf-rule"></div><div class="cf-sub">Book One</div></div><span class="cf-sub">2011</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>The Grievance Committee<span class="dash">—</span>Book One</h3>
+          <div class="cat-meta"><span class="cat-genre">Legal Thriller</span><span class="cat-isbn">ISBN 978-1466498075</span></div>
+          <p class="cat-desc">In this proceeding before the Grievance Committee, a serial shoplifter accuses her court-appointed lawyer of tricking her into sexual relations with him. He defends himself, arguing that it is just a &ldquo;lover&rsquo;s quarrel&rdquo; and that Texas law does not prohibit a lawyer&rsquo;s sexual relations with a client. Later, a jury trial involving a Catholic woman priest and a judge with something to hide complicates the story.</p>
+          <div class="cat-btns">
+            <a href="grievance-committee.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 2. A Serious Mistake -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2012</span><span class="ord">Book II</span></div>
+        <div class="cover">
+          <img src="A Serious Mistake.png" alt="Book cover of A Serious Mistake by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">A Serious Mistake</div><div class="cf-rule"></div><div class="cf-sub">A Novel</div></div><span class="cf-sub">2012</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>A Serious Mistake</h3>
+          <div class="cat-meta"><span class="cat-genre">Legal Thriller</span><span class="cat-isbn">ISBN 9781482660890</span></div>
+          <p class="cat-desc">For Scott Lonnigan, a straight shooter, his law practice and his service on the Grievance Committee are more than just a job—they are his life. But one serious mistake threatens not only his law licence but also brands him a criminal. As Scott faces the consequences of his actions, his future as a lawyer hangs in the balance. And just when everything seems lost, an unexpected turn of events changes the course of his fate.</p>
+          <div class="cat-btns">
+            <a href="serious-mistake.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 3. To Get Even, a Novel -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2013</span><span class="ord">Book III</span></div>
+        <div class="cover">
+          <img src="To Get Even.png" alt="Book cover of To Get Even, a Novel by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">To Get Even</div><div class="cf-rule"></div><div class="cf-sub">A Novel</div></div><span class="cf-sub">2013</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>To Get Even, <em style="font-style:italic">a Novel</em></h3>
+          <div class="cat-meta"><span class="cat-genre">Legal Thriller</span><span class="cat-isbn">ISBN 9781492832331</span></div>
+          <p class="cat-desc">Why is someone—maybe the opposing lawyer or party, or even the judge or others, or perhaps the lawyer&rsquo;s own client—sending death threats to this personal injury lawyer?</p>
+          <div class="cat-btns">
+            <a href="to-get-even.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 4. Lawyer Magic -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2014</span><span class="ord">Book IV</span></div>
+        <div class="cover">
+          <img src="Lawyer Magic.png" alt="Book cover of Lawyer Magic by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">Lawyer Magic</div><div class="cf-rule"></div><div class="cf-sub">A Novel</div></div><span class="cf-sub">2014</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>Lawyer Magic</h3>
+          <div class="cat-meta"><span class="cat-genre">Legal Thriller</span><span class="cat-isbn">ISBN 9781496173225</span></div>
+          <p class="cat-desc">One lawyer in this medical malpractice jury trial possesses the lawyer magic to slay the dragon. The lawyer reprimanded for witness abuse and improper jury argument? Or is it the lawyer owning anger-management issues requiring counselling by a Catholic woman priest?</p>
+          <div class="cat-btns">
+            <a href="lawyer-magic.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 5. Senator White -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2015</span><span class="ord">Book V</span></div>
+        <div class="cover">
+          <img src="Senator White.png" alt="Book cover of Senator White by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">Senator White</div><div class="cf-rule"></div><div class="cf-sub">A Novel</div></div><span class="cf-sub">2015</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>Senator White</h3>
+          <div class="cat-meta"><span class="cat-genre">Legal Thriller</span><span class="cat-isbn">ISBN 978-1-5088-3340-6</span></div>
+          <p class="cat-desc">A powerful Texas state senator, accused of bungling a woman&rsquo;s divorce case, uses his status and his lover&rsquo;s cunning to defend his law licence—but with some surprising results.</p>
+          <div class="cat-btns">
+            <a href="senator-white.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 6. Escape from Apartheid -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2018</span><span class="ord">Book VI</span></div>
+        <div class="cover">
+          <img src="Escape from Apartheid.png" alt="Book cover of Escape from Apartheid by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">Escape from Apartheid</div><div class="cf-rule"></div><div class="cf-sub">A Novel</div></div><span class="cf-sub">2018</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>Escape from Apartheid</h3>
+          <div class="cat-meta"><span class="cat-genre">Historical Fiction</span><span class="cat-isbn">ISBN 9781985622067</span></div>
+          <p class="cat-desc">A historical novel patterned after Ken Follett&rsquo;s <em>The Pillars of the Earth</em>, telling five interconnected stories: Charles Washington, a runaway boy who marries a Zulu princess; Father John O&rsquo;Malley, a priest secretly working for rebels; Frederick Kruger, a white winegrower and South African parliamentarian who protects the family for years; Jan Smuts, Premier of South Africa; and Nelson Mandela.</p>
+          <div class="cat-btns">
+            <a href="escape-from-apartheid.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 7. The Home, a novel -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2019<span style="font-size:.9rem">&amp;</span><br>2026</span><span class="ord">Book VII</span></div>
+        <div class="cover">
+          <img src="The Home.png" alt="Book cover of The Home, a novel by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">The Home</div><div class="cf-rule"></div><div class="cf-sub">A Novel</div></div><span class="cf-sub">2019 &amp; 2026</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>The Home, <em style="font-style:italic">a novel</em></h3>
+          <div class="cat-meta"><span class="cat-genre">Drama</span><span class="cat-isbn">ISBN — not yet supplied</span></div>
+          <p class="cat-desc">Thirteen-year-old Johnny Porter is stuck in an orphanage without a family. Set from May 1951 to July 1952, this is a story of loneliness, poverty, belonging, family, childhood, institutional life, freedom and emotional survival.</p>
+          <div class="cat-btns">
+            <a href="the-home.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 8. Lawyer Short Stories -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2020</span><span class="ord">Book VIII</span></div>
+        <div class="cover">
+          <img src="Lawyer Short Stories.png" alt="Book cover of Lawyer Short Stories by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">Lawyer Short Stories</div><div class="cf-rule"></div><div class="cf-sub">Stories</div></div><span class="cf-sub">2020</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>Lawyer Short Stories</h3>
+          <div class="cat-meta"><span class="cat-genre">Legal Fiction / Short Stories</span><span class="cat-isbn">ISBN 9798657476996</span></div>
+          <p class="cat-desc">Creates unexpected psychological and moral dilemmas for the characters in the stories — including a trial lawyer almost fooled by movie tricks, a lawyer on a real fishing expedition, a lawyer with a heart full of kindness, a lawyer fired for the wrong reason, and a lawyer hired by Walt Disney&rsquo;s nephew.</p>
+          <div class="cat-btns">
+            <a href="lawyer-short-stories.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 9. More Lawyer Short Stories -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2022</span><span class="ord">Book IX</span></div>
+        <div class="cover">
+          <img src="More Lawyer Short Stories.png" alt="Book cover of More Lawyer Short Stories by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">More Lawyer Short Stories</div><div class="cf-rule"></div><div class="cf-sub">Stories</div></div><span class="cf-sub">2022</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>More Lawyer Short Stories</h3>
+          <div class="cat-meta"><span class="cat-genre">Legal Fiction / Short Stories</span><span class="cat-isbn">ISBN 9798428690859</span></div>
+          <p class="cat-desc">For lawyers, non-lawyers, and wannabees! Enjoy these stories: <em>The Alienation of Affection</em>, <em>Breaking Up Is Hard to Do</em>, <em>The Case of the Little Finger</em>, <em>I Believe in Angels</em>, <em>Unintended Consequences</em>, <em>Why I Hate Lawyers</em> — and more.</p>
+          <div class="cat-btns">
+            <a href="more-lawyer-short-stories.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 10. Persons of Interest -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2023</span><span class="ord">Book X</span></div>
+        <div class="cover">
+          <img src="Persons of Interest.png" alt="Book cover of Persons of Interest by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">Persons of Interest</div><div class="cf-rule"></div><div class="cf-sub">A Mystery</div></div><span class="cf-sub">2023</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>Persons of Interest</h3>
+          <div class="cat-meta"><span class="cat-genre">Murder Mystery</span><span class="cat-isbn">ISBN 9798379225957</span></div>
+          <p class="cat-desc"><span class="pending">A murder mystery by Frank R. Southers. The full book description is a placeholder awaiting the author&rsquo;s final approved wording.</span></p>
+          <div class="cat-btns">
+            <a href="persons-of-interest.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 11. Puppy Dog Tales -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2024</span><span class="ord">Book XI</span></div>
+        <div class="cover">
+          <img src="Puppy Dog Tales.png" alt="Book cover of Puppy Dog Tales by Frank R. Southers and Don Rose"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Southers &amp; Rose</span><div><div class="cf-title">Puppy Dog Tales</div><div class="cf-rule"></div><div class="cf-sub">A Novel</div></div><span class="cf-sub">2024</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>Puppy Dog Tales</h3>
+          <div class="cat-meta"><span class="cat-genre">Coming-of-Age Drama</span><span class="cat-isbn">ISBN 979-8-89138-161-2</span></div>
+          <p class="cat-desc">A coming-of-age drama co-authored by Frank R. Southers and Don Rose, intended for readers aged 13 and above. Includes adult themes — and is also intended for dog lovers.</p>
+          <p class="cat-extra">Co-authored with Don Rose · Published by Mascot Kids, an imprint of Amplify Publishing Group · Also available through Barnes &amp; Noble via Mascot Kids.</p>
+          <div class="cat-btns">
+            <a href="puppy-dog-tales.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- 12. Surprises -->
+      <li class="cat-row reveal">
+        <div class="cat-num"><span class="yr">2026</span><span class="ord">Book XII</span></div>
+        <div class="cover">
+          <img src="Surprises.png" alt="Book cover of Surprises by Frank R. Southers"
+               onload="this.parentElement.classList.add('done')"
+               onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-cover','done')">
+          <div class="cover-fallback"><span class="cf-author">Frank R. Southers</span><div><div class="cf-title">Surprises</div><div class="cf-rule"></div><div class="cf-sub">Twelve Stories</div></div><span class="cf-sub">2026</span></div>
+        </div>
+        <div class="cat-body">
+          <h3>Surprises<span class="new-flag">Latest</span></h3>
+          <div class="cat-meta"><span class="cat-genre">Short-Story Collection</span><span class="cat-isbn">ISBN 9798197478382</span></div>
+          <p class="cat-desc">In this collection of twelve different short stories, you will discover more than a crackerjack surprise—whether it&rsquo;s in &ldquo;A Long Romance,&rdquo; or in &ldquo;Custody,&rdquo; or in &ldquo;Runaway Kid,&rdquo; or in &ldquo;The Will Contest,&rdquo; or in &ldquo;A Feisty Old Lady,&rdquo; or in any of the other six stories.</p>
+          <div class="cat-btns">
+            <a href="surprises.html" class="btn detail-btn">View Details</a>
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Buy on Amazon</a>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+<!-- Purchase information -->
+<section class="section purchase dark">
+  <div class="section-inner">
+    <div>
+      <p class="eyebrow reveal">Where To Buy</p>
+      <h2 class="reveal">Every Book, One Author Store</h2>
+      <div class="ornament left reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+      <p class="reveal">All twelve books are available in English, in paperback and Kindle formats, through the official Amazon Author Store of Frank R. Southers. <em>Puppy Dog Tales</em> is also available through Barnes &amp; Noble via Mascot Kids.</p>
+      <p class="reveal">This website is not an online store. Readers are invited to purchase through Amazon, or to contact the author directly about signed copies.</p>
+      <div class="btn-row reveal">
+        <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener" class="btn btn-gold">Amazon Author Store</a>
+        <a href="contact.html" class="btn btn-outline-gold">Ask About Signed Copies</a>
+      </div>
+    </div>
+    <div class="terms reveal">
+      <h3>At A Glance</h3>
+      <ul>
+        <li>Twelve books, 2011–2026</li>
+        <li>English · Paperback · Kindle</li>
+        <li>All available on Amazon</li>
+        <li>Books I–V: legal-thriller series, read in order</li>
+        <li>Book XI co-authored with Don Rose</li>
+        <li>Book XII: twelve stories, each with a surprise</li>
+        <li>All self-published, except Book XI (Mascot Kids, an imprint of Amplify Publishing Group)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="f-brand">
+      <a href="index.html" class="wordmark" style="display:inline-flex"><span class="wm-name">Frank R. Southers</span></a>
+      <p>Author of legal thrillers, historical fiction, drama and short stories. Twelve books, drawn from a lifetime of law and human observation.</p>
+    </div>
+    <div class="f-col">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="news-events.html">News &amp; Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h3>The Books</h3>
+      <ul>
+        <li><a href="grievance-committee.html">The Grievance Committee</a></li>
+        <li><a href="escape-from-apartheid.html">Escape from Apartheid</a></li>
+        <li><a href="the-home.html">The Home, a novel</a></li>
+        <li><a href="persons-of-interest.html">Persons of Interest</a></li>
+        <li><a href="surprises.html">Surprises</a></li>
+        <li><a href="books.html">All Twelve Books →</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:southersbooks@gmail.com" class="f-email">southersbooks@gmail.com</a></li></ul>
+      <!-- EDITABLE PLACEHOLDERS: replace each platform homepage URL below with
+           Frank's actual profile URL once it has been supplied. -->
+      <div class="social-row" aria-label="Social media">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (profile URL to be supplied)" title="Facebook — profile URL to be supplied">
+          <svg viewBox="0 0 24 24"><path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok (profile URL to be supplied)" title="TikTok — profile URL to be supplied">
+          <svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.4c0 3.6-2.9 6.5-6.5 6.5S3.6 18.6 3.6 15s2.9-6.5 6.5-6.5c.4 0 .7 0 1.1.1v3.2c-.3-.1-.7-.2-1.1-.2-1.9 0-3.4 1.5-3.4 3.4s1.5 3.4 3.4 3.4 3.4-1.5 3.4-3.4V3h3.1z"/></svg>
+        </a>
+        <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X, formerly Twitter (profile URL to be supplied)" title="X — profile URL to be supplied">
+          <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.7 7.7L23 22h-6.8l-5-6.6L5.6 22H2.5l7.2-8.2L1.8 2h7l4.5 6 5.6-6zm-1.2 18h1.9L7.1 3.9H5.1L17.7 20z"/></svg>
+        </a>
+      </div>
+      <a class="f-amazon" href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener">Amazon Author Store</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Frank R. Southers. All Rights Reserved.</span>
+    <span class="sig">Frank R. Southers, Author</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Loading screen with failsafe */
+  var loader = document.getElementById('loader');
+  var loaderDone = false;
+  function hideLoader(){
+    if(loaderDone || !loader) return;
+    loaderDone = true;
+    loader.classList.add('hidden');
+    setTimeout(function(){ if(loader && loader.parentNode){ loader.parentNode.removeChild(loader); } }, 800);
+  }
+  if(document.readyState === 'complete'){ setTimeout(hideLoader, 700); }
+  else { window.addEventListener('load', function(){ setTimeout(hideLoader, 500); }); }
+  setTimeout(hideLoader, 2800);
+  document.body.classList.add('loaded');
+
+  /* Header shadow */
+  var header = document.getElementById('siteHeader');
+  function onScroll(){ if(header){ header.classList.toggle('scrolled', window.scrollY > 24); } }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* Active nav */
+  var page = document.body.getAttribute('data-page');
+  document.querySelectorAll('[data-nav]').forEach(function(el){
+    if(el.getAttribute('data-nav') === page){ el.classList.add('current'); }
+  });
+
+  /* Books dropdown */
+  var dropWrap = document.getElementById('booksDrop');
+  var dropBtn  = document.getElementById('dropBtn');
+  if(dropWrap && dropBtn){
+    dropBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = dropWrap.classList.toggle('open');
+      dropBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function(e){
+      if(!dropWrap.contains(e.target)){ dropWrap.classList.remove('open'); dropBtn.setAttribute('aria-expanded','false'); }
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ dropWrap.classList.remove('open'); dropBtn.setAttribute('aria-expanded','false'); }
+    });
+  }
+
+  /* Mobile menu */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  var mnBooksBtn = document.getElementById('mnBooksBtn');
+  var mnBooks = document.getElementById('mnBooks');
+  function setMenu(open){
+    if(!burger || !mobileNav) return;
+    burger.classList.toggle('open', open);
+    mobileNav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    mobileNav.setAttribute('aria-hidden', open ? 'false' : 'true');
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.classList.toggle('no-scroll', open);
+  }
+  if(burger && mobileNav){
+    burger.addEventListener('click', function(){ setMenu(!mobileNav.classList.contains('open')); });
+    mobileNav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && mobileNav.classList.contains('open')){ setMenu(false); }
+    });
+  }
+  if(mnBooksBtn && mnBooks){
+    mnBooksBtn.addEventListener('click', function(){
+      var open = mnBooks.classList.toggle('open');
+      mnBooksBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  /* Scroll reveal */
+  var revealEls = document.querySelectorAll('.reveal');
+  if(reduceMotion || !('IntersectionObserver' in window)){
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>

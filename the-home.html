@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Home, a novel | Frank R. Southers — Author</title>
+  <meta name="description" content="Discover The Home, a novel by Frank R. Southers. A cinematic early-1950s drama set from May 1951 to July 1952, following thirteen-year-old Johnny Porter through loneliness, resilience, and institutional childhood.">
+  <meta name="author" content="Frank R. Southers">
+
+  <!-- Optional typography enhancement; system fallbacks embedded in CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       FRANK R. SOUTHERS — OFFICIAL AUTHOR WEBSITE
+       FILE: the-home.html (Historical Drama, 2019 / 2026)
+       Self-contained document. All CSS and JavaScript embedded.
+       ========================================================================== */
+
+    :root {
+      --midnight: #091C3A;
+      --midnight-2: #0D2547;
+      --sapphire: #164E91;
+      --gold: #D4AF37;
+      --gold-soft: #E6CE85;
+      --white: #FFFFFF;
+      --cream: #FAF7F0;
+      --parchment: #F3ECDC;
+      --parchment-ink: #2A2115;
+      --ink: #1A2436;
+      --slate: #4A5568;
+      --slate-soft: #6B7280;
+      --line: #E3E0D6;
+      --line-dark: rgba(212, 175, 55, 0.25);
+
+      --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --sans: 'Lato', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+
+      --shadow-sm: 0 2px 8px rgba(9, 28, 58, 0.06);
+      --shadow-md: 0 8px 24px rgba(9, 28, 58, 0.10);
+      --shadow-lg: 0 16px 40px rgba(9, 28, 58, 0.16);
+      --shadow-gold: 0 10px 30px rgba(212, 175, 55, 0.25);
+
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 14px;
+      --trans: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      background-color: var(--midnight);
+    }
+
+    body {
+      font-family: var(--sans);
+      color: var(--ink);
+      background-color: var(--white);
+      line-height: 1.7;
+      overflow-x: hidden;
+      opacity: 0;
+      transition: opacity 0.5s ease-in;
+    }
+
+    body.loaded {
+      opacity: 1;
+    }
+
+    body.no-scroll {
+      overflow: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--trans);
+    }
+
+    /* --------------------------------------------------------------------------
+       PRELOADER
+       -------------------------------------------------------------------------- */
+    #loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: var(--midnight);
+      z-index: 99999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    #loader.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .loader-brand {
+      text-align: center;
+    }
+
+    .loader-name {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 0.4rem;
+    }
+
+    .loader-role {
+      font-size: 0.8rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .loader-bar {
+      width: 140px;
+      height: 2px;
+      background: rgba(212, 175, 55, 0.2);
+      margin: 1.8rem auto 0;
+      position: relative;
+      overflow: hidden;
+      border-radius: 2px;
+    }
+
+    .loader-bar::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -50%;
+      width: 50%;
+      height: 100%;
+      background: var(--gold);
+      animation: loadPulse 1.4s infinite ease-in-out;
+    }
+
+    @keyframes loadPulse {
+      0% { left: -50%; width: 30%; }
+      50% { left: 35%; width: 50%; }
+      100% { left: 100%; width: 30%; }
+    }
+
+    /* --------------------------------------------------------------------------
+       HEADER & NAVIGATION
+       -------------------------------------------------------------------------- */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(9, 28, 58, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+      transition: var(--trans);
+    }
+
+    .site-header.scrolled {
+      background: rgba(9, 28, 58, 0.98);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wordmark {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .wm-name {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--white);
+      line-height: 1.1;
+    }
+
+    .wm-div {
+      width: 36px;
+      height: 1.5px;
+      background: var(--gold);
+      margin: 4px 0 3px;
+    }
+
+    .wm-role {
+      font-size: 0.72rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 400;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+    }
+
+    .nav-link {
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cream);
+      font-weight: 400;
+      position: relative;
+      padding: 0.4rem 0;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--gold);
+      transition: width 0.3s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.current {
+      color: var(--gold);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.current::after {
+      width: 100%;
+    }
+
+    /* Books Dropdown */
+    .nav-dropdown {
+      position: relative;
+    }
+
+    .drop-btn {
+      background: none;
+      border: none;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cream);
+      padding: 0.4rem 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: var(--trans);
+    }
+
+    .drop-btn:hover,
+    .drop-btn.active {
+      color: var(--gold);
+    }
+
+    .drop-btn svg {
+      width: 10px;
+      height: 10px;
+      fill: currentColor;
+      transition: transform 0.3s ease;
+    }
+
+    .drop-btn.active svg {
+      transform: rotate(180deg);
+    }
+
+    .drop-panel {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      width: 320px;
+      background: var(--midnight-2);
+      border: 1px solid var(--line-dark);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      padding: 0.8rem 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--trans);
+      z-index: 1001;
+      max-height: 70vh;
+      overflow-y: auto;
+    }
+
+    .drop-panel.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .drop-item {
+      display: block;
+      padding: 0.55rem 1.2rem;
+      font-size: 0.82rem;
+      color: var(--cream);
+      line-height: 1.3;
+      border-left: 2px solid transparent;
+      transition: var(--trans);
+    }
+
+    .drop-item:hover,
+    .drop-item.current {
+      background: rgba(212, 175, 55, 0.08);
+      color: var(--gold);
+      border-left-color: var(--gold);
+      padding-left: 1.4rem;
+    }
+
+    .drop-divider {
+      height: 1px;
+      background: rgba(212, 175, 55, 0.15);
+      margin: 0.5rem 0;
+    }
+
+    .drop-all {
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 0.78rem;
+    }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--midnight) !important;
+      padding: 0.5rem 1.1rem;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      box-shadow: 0 2px 10px rgba(212, 175, 55, 0.2);
+    }
+
+    .nav-cta::after {
+      display: none !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold-soft);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-gold);
+    }
+
+    .burger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      width: 32px;
+      height: 24px;
+      position: relative;
+      z-index: 1002;
+    }
+
+    .burger span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background: var(--gold);
+      position: absolute;
+      left: 0;
+      transition: var(--trans);
+    }
+
+    .burger span:nth-child(1) { top: 2px; }
+    .burger span:nth-child(2) { top: 11px; }
+    .burger span:nth-child(3) { top: 20px; }
+
+    .burger.open span:nth-child(1) {
+      top: 11px;
+      transform: rotate(45deg);
+    }
+
+    .burger.open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .burger.open span:nth-child(3) {
+      top: 11px;
+      transform: rotate(-45deg);
+    }
+
+    /* Mobile Nav Drawer */
+    .mobile-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: var(--midnight);
+      z-index: 1001;
+      padding: 6rem 2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      overflow-y: auto;
+      transform: translateY(-100%);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mobile-nav.open {
+      transform: translateY(0);
+    }
+
+    .mn-link {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: var(--white);
+      padding: 0.4rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .mn-link.current,
+    .mn-link:hover {
+      color: var(--gold);
+    }
+
+    .mn-books-btn {
+      background: none;
+      border: none;
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: var(--white);
+      padding: 0.4rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      cursor: pointer;
+    }
+
+    .mn-books-sub {
+      display: none;
+      padding-left: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    .mn-books-sub.open {
+      display: block;
+    }
+
+    .mn-sub-item {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--cream);
+      padding: 0.4rem 0;
+    }
+
+    .mn-sub-item:hover,
+    .mn-sub-item.current {
+      color: var(--gold);
+    }
+
+    /* --------------------------------------------------------------------------
+       SHARED COMPONENTS & BOOK HERO
+       -------------------------------------------------------------------------- */
+    .section-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 5rem 1.5rem;
+    }
+
+    .band-cream {
+      background-color: var(--cream);
+    }
+
+    .band-parchment {
+      background-color: var(--parchment);
+      color: var(--parchment-ink);
+    }
+
+    .band-midnight {
+      background-color: var(--midnight);
+      color: var(--cream);
+    }
+
+    /* Book Hero */
+    .book-hero {
+      background: linear-gradient(180deg, var(--midnight) 0%, #1c150c 100%);
+      color: var(--white);
+      padding: 8rem 1.5rem 5rem;
+      border-bottom: 1px solid var(--line-dark);
+      position: relative;
+    }
+
+    .book-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 80% 20%, rgba(212, 175, 55, 0.15) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .bh-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 3.5rem;
+      align-items: start;
+      position: relative;
+      z-index: 2;
+    }
+
+    .crumbs {
+      grid-column: 1 / -1;
+      font-size: 0.82rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--slate-soft);
+      margin-bottom: -1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .crumbs a {
+      color: var(--gold-soft);
+    }
+
+    .crumbs a:hover {
+      color: var(--white);
+      text-decoration: underline;
+    }
+
+    .crumbs span {
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    /* Cover Display */
+    .cover-wrap {
+      position: sticky;
+      top: 6rem;
+    }
+
+    .cover-box {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(212, 175, 55, 0.3);
+      position: relative;
+      background: #110e08;
+    }
+
+    .cover-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .cover-box:hover img {
+      transform: scale(1.02);
+    }
+
+    .cover-fallback {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #2b1f14 0%, #0d0804 100%);
+      color: var(--gold);
+      padding: 2rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-align: center;
+      border: 2px solid var(--gold);
+      box-sizing: border-box;
+    }
+
+    .cf-author {
+      font-family: var(--serif);
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream);
+    }
+
+    .cf-title {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+    }
+
+    .cf-rule {
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0.8rem auto;
+    }
+
+    .cf-sub {
+      font-size: 0.78rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+    }
+
+    .cover-badge {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: var(--gold);
+      color: var(--midnight);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.7rem;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      z-index: 3;
+    }
+
+    /* Book Hero Content */
+    .bh-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.4rem;
+    }
+
+    .bh-eyebrow {
+      font-size: 0.82rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .bh-eyebrow::before {
+      content: '';
+      width: 24px;
+      height: 2px;
+      background: var(--gold);
+    }
+
+    .bh-title {
+      font-family: var(--serif);
+      font-size: 2.8rem;
+      font-weight: 900;
+      line-height: 1.15;
+      color: var(--white);
+    }
+
+    .bh-tagline {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-style: italic;
+      color: var(--gold-soft);
+      line-height: 1.4;
+    }
+
+    .bh-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin: 0.2rem 0;
+    }
+
+    .chip {
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.8rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 20px;
+      color: var(--cream);
+    }
+
+    .bh-desc {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: var(--cream);
+      margin-top: 0.5rem;
+    }
+
+    .bh-desc p {
+      margin-bottom: 1rem;
+    }
+
+    .bh-quote {
+      border-left: 3px solid var(--gold);
+      padding: 1.2rem 1.5rem;
+      background: rgba(212, 175, 55, 0.08);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-family: var(--serif);
+      font-style: italic;
+      color: var(--parchment);
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin: 0.5rem 0 1rem;
+    }
+
+    .bh-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1rem;
+      align-items: center;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--gold);
+      color: var(--midnight);
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.85rem 1.8rem;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-soft);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-gold);
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      color: var(--cream);
+      font-weight: 600;
+      font-size: 0.92rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.85rem 1.6rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(212, 175, 55, 0.05);
+    }
+
+    /* --------------------------------------------------------------------------
+       EDITORIAL SECTIONS
+       -------------------------------------------------------------------------- */
+    .sec-eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--sapphire);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .sec-eyebrow.gold {
+      color: var(--gold);
+    }
+
+    .sec-title {
+      font-family: var(--serif);
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--midnight);
+      margin-bottom: 1.2rem;
+      line-height: 1.2;
+    }
+
+    .sec-title.light {
+      color: var(--white);
+    }
+
+    .gold-divider {
+      width: 50px;
+      height: 3px;
+      background: var(--gold);
+      margin: 0 0 2rem;
+    }
+
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5rem;
+      align-items: start;
+    }
+
+    .lead-p {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: var(--midnight);
+      font-weight: 400;
+      margin-bottom: 1.2rem;
+    }
+
+    .body-p {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--slate);
+      margin-bottom: 1.2rem;
+    }
+
+    /* Characters Grid */
+    .char-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .char-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 1.8rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--trans);
+    }
+
+    .char-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .char-role {
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sapphire);
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .char-name {
+      font-family: var(--serif);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--midnight);
+      margin-bottom: 0.6rem;
+    }
+
+    .char-desc {
+      font-size: 0.92rem;
+      color: var(--slate);
+      line-height: 1.65;
+    }
+
+    /* Authentic Book Excerpt Callout (Page 132 & Page 1) */
+    .excerpt-box {
+      background: #110e08;
+      color: var(--parchment);
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      padding: 2.8rem;
+      margin: 3rem 0;
+      position: relative;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .excerpt-box::before {
+      content: '“';
+      position: absolute;
+      top: 1rem;
+      left: 1.5rem;
+      font-family: var(--serif);
+      font-size: 5rem;
+      color: rgba(212, 175, 55, 0.15);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .excerpt-cite {
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+      display: block;
+    }
+
+    .excerpt-lines {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      line-height: 1.9;
+      color: var(--white);
+      font-style: italic;
+    }
+
+    .excerpt-lines p {
+      margin-bottom: 0.4rem;
+    }
+
+    /* Review Card (OnlineBookClub) */
+    .review-card {
+      background: var(--white);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+      margin-top: 1.5rem;
+    }
+
+    .rev-stars {
+      color: var(--gold);
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+      letter-spacing: 2px;
+    }
+
+    .rev-quote {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--midnight);
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .rev-meta {
+      font-size: 0.82rem;
+      color: var(--slate-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .rev-source {
+      font-weight: 700;
+      color: var(--sapphire);
+    }
+
+    /* Details Metadata Box */
+    .details-box {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--line);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .detail-row dt {
+      font-size: 0.78rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--slate-soft);
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+
+    .detail-row dd {
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      color: var(--midnight);
+      font-weight: 600;
+    }
+
+    /* Signed Copy Band */
+    .signed-band {
+      background: linear-gradient(135deg, var(--midnight) 0%, #1e1307 100%);
+      color: var(--white);
+      border-top: 1px solid var(--line-dark);
+      border-bottom: 1px solid var(--line-dark);
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+
+    .signed-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .signed-title {
+      font-family: var(--serif);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 0.8rem;
+    }
+
+    .signed-desc {
+      font-size: 1rem;
+      color: var(--cream);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    /* Next / Prev Navigation Bar */
+    .book-pager {
+      background: var(--cream);
+      border-top: 1px solid var(--line);
+      padding: 3rem 1.5rem;
+    }
+
+    .pager-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .pager-btn {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.5rem;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      transition: var(--trans);
+      max-width: 48%;
+    }
+
+    .pager-btn:hover {
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .pager-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--slate-soft);
+      font-weight: 700;
+    }
+
+    .pager-title {
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--midnight);
+    }
+
+    .pager-btn.next {
+      text-align: right;
+      margin-left: auto;
+    }
+
+    /* Decorative Eyeglass Animation */
+    .glasses-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 2rem 0 1rem;
+    }
+
+    .glasses-svg {
+      width: 70px;
+      height: 24px;
+      stroke: var(--gold);
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.75;
+      transition: var(--trans);
+    }
+
+    .glasses-svg:hover {
+      opacity: 1;
+      transform: scale(1.08);
+    }
+
+    /* --------------------------------------------------------------------------
+       FOOTER
+       -------------------------------------------------------------------------- */
+    .site-footer {
+      background: var(--midnight);
+      color: var(--cream);
+      border-top: 1px solid var(--line-dark);
+      padding: 4.5rem 1.5rem 2rem;
+    }
+
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1.2fr 1.2fr;
+      gap: 3rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .footer-brand .wm-name {
+      font-size: 1.4rem;
+    }
+
+    .footer-about {
+      font-size: 0.9rem;
+      color: var(--cream-dark);
+      line-height: 1.7;
+      margin-top: 1rem;
+      max-width: 380px;
+    }
+
+    .footer-heading {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+      letter-spacing: 0.05em;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.6rem;
+    }
+
+    .footer-links a {
+      font-size: 0.88rem;
+      color: var(--cream);
+      transition: var(--trans);
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+      padding-left: 4px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 0.8rem;
+      margin-top: 1rem;
+    }
+
+    .social-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      transition: var(--trans);
+    }
+
+    .social-btn:hover {
+      background: var(--gold);
+      color: var(--midnight);
+      transform: translateY(-2px);
+    }
+
+    .social-btn svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--slate-soft);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-bottom .sig {
+      font-family: var(--serif);
+      font-style: italic;
+      color: var(--gold-soft);
+    }
+
+    /* --------------------------------------------------------------------------
+       SCROLL REVEAL ANIMATIONS
+       -------------------------------------------------------------------------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* --------------------------------------------------------------------------
+       RESPONSIVE BREAKPOINTS
+       -------------------------------------------------------------------------- */
+    @media (max-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+      }
+      .bh-grid {
+        grid-template-columns: 280px 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .desktop-nav {
+        display: none;
+      }
+      .burger {
+        display: block;
+      }
+      .bh-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .cover-wrap {
+        max-width: 280px;
+        margin: 0 auto;
+        position: static;
+      }
+      .bh-eyebrow {
+        justify-content: center;
+      }
+      .bh-chips {
+        justify-content: center;
+      }
+      .bh-actions {
+        justify-content: center;
+      }
+      .editorial-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .details-grid {
+        grid-template-columns: 1fr;
+      }
+      .pager-inner {
+        flex-direction: column;
+      }
+      .pager-btn {
+        max-width: 100%;
+        width: 100%;
+      }
+      .bh-title {
+        font-size: 2.2rem;
+      }
+      .excerpt-box {
+        padding: 2rem 1.5rem;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .bh-title {
+        font-size: 1.85rem;
+      }
+      .sec-title {
+        font-size: 1.7rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body data-page="books">
+
+  <!-- ==========================================================================
+       PRELOADER
+       ========================================================================== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-brand">
+      <div class="loader-name">Frank R. Southers</div>
+      <div class="loader-role">Author</div>
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="index.html" class="wordmark" aria-label="Frank R. Southers — Home">
+        <span class="wm-name">Frank R. Southers</span>
+        <span class="wm-div"></span>
+        <span class="wm-role">Author</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-nav="index">Home</a>
+        <a href="about.html" class="nav-link" data-nav="about">About</a>
+
+        <!-- Books Dropdown -->
+        <div class="nav-dropdown" id="booksDrop">
+          <button class="drop-btn" id="dropBtn" aria-expanded="false" aria-haspopup="true">
+            Books
+            <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg>
+          </button>
+          <div class="drop-panel" id="dropPanel" role="menu">
+            <a href="grievance-committee.html" class="drop-item" role="menuitem">1. The Grievance Committee—Book One</a>
+            <a href="serious-mistake.html" class="drop-item" role="menuitem">2. A Serious Mistake</a>
+            <a href="to-get-even.html" class="drop-item" role="menuitem">3. To Get Even, a Novel</a>
+            <a href="lawyer-magic.html" class="drop-item" role="menuitem">4. Lawyer Magic</a>
+            <a href="senator-white.html" class="drop-item" role="menuitem">5. Senator White</a>
+            <a href="escape-from-apartheid.html" class="drop-item" role="menuitem">6. Escape from Apartheid</a>
+            <a href="the-home.html" class="drop-item current" role="menuitem">7. The Home, a novel</a>
+            <a href="lawyer-short-stories.html" class="drop-item" role="menuitem">8. Lawyer Short Stories</a>
+            <a href="more-lawyer-short-stories.html" class="drop-item" role="menuitem">9. More Lawyer Short Stories</a>
+            <a href="persons-of-interest.html" class="drop-item" role="menuitem">10. Persons of Interest</a>
+            <a href="puppy-dog-tales.html" class="drop-item" role="menuitem">11. Puppy Dog Tales</a>
+            <a href="surprises.html" class="drop-item" role="menuitem">12. Surprises</a>
+            <div class="drop-divider"></div>
+            <a href="books.html" class="drop-item drop-all" role="menuitem">View Complete Collection &rarr;</a>
+          </div>
+        </div>
+
+        <a href="reviews.html" class="nav-link" data-nav="reviews">Reviews</a>
+        <a href="news-events.html" class="nav-link" data-nav="news">News &amp; Events</a>
+        <a href="faq.html" class="nav-link" data-nav="faq">FAQ</a>
+        <a href="contact.html" class="nav-link nav-cta" data-nav="contact">Contact</a>
+      </nav>
+
+      <button class="burger" id="burgerBtn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="index.html" class="mn-link">Home</a>
+    <a href="about.html" class="mn-link">About Frank</a>
+    
+    <div>
+      <button class="mn-books-btn" id="mnBooksToggle">
+        <span>Books (12 Titles)</span>
+        <span id="mnPlus">+</span>
+      </button>
+      <div class="mn-books-sub" id="mnBooksSub">
+        <a href="grievance-committee.html" class="mn-sub-item">1. The Grievance Committee—Book One</a>
+        <a href="serious-mistake.html" class="mn-sub-item">2. A Serious Mistake</a>
+        <a href="to-get-even.html" class="mn-sub-item">3. To Get Even, a Novel</a>
+        <a href="lawyer-magic.html" class="mn-sub-item">4. Lawyer Magic</a>
+        <a href="senator-white.html" class="mn-sub-item">5. Senator White</a>
+        <a href="escape-from-apartheid.html" class="mn-sub-item">6. Escape from Apartheid</a>
+        <a href="the-home.html" class="mn-sub-item current">7. The Home, a novel</a>
+        <a href="lawyer-short-stories.html" class="mn-sub-item">8. Lawyer Short Stories</a>
+        <a href="more-lawyer-short-stories.html" class="mn-sub-item">9. More Lawyer Short Stories</a>
+        <a href="persons-of-interest.html" class="mn-sub-item">10. Persons of Interest</a>
+        <a href="puppy-dog-tales.html" class="mn-sub-item">11. Puppy Dog Tales</a>
+        <a href="surprises.html" class="mn-sub-item">12. Surprises</a>
+        <a href="books.html" class="mn-sub-item" style="color:var(--gold); font-weight:700;">All Books Overview &rarr;</a>
+      </div>
+    </div>
+
+    <a href="reviews.html" class="mn-link">Reviews</a>
+    <a href="news-events.html" class="mn-link">News &amp; Events</a>
+    <a href="faq.html" class="mn-link">FAQ</a>
+    <a href="contact.html" class="mn-link" style="color:var(--gold);">Contact Author</a>
+  </div>
+
+  <!-- ==========================================================================
+       MAIN CONTENT
+       ========================================================================== -->
+  <main id="mainContent">
+
+    <!-- BOOK HERO -->
+    <section class="book-hero" aria-labelledby="bookTitle">
+      <div class="bh-grid">
+        
+        <div class="crumbs">
+          <a href="index.html">Home</a> <span>/</span>
+          <a href="books.html">Books</a> <span>/</span>
+          <span>The Home, a novel</span>
+        </div>
+
+        <!-- Cover Column -->
+        <div class="cover-wrap">
+          <div class="cover-box">
+            <span class="cover-badge">Historical Drama</span>
+            <img src="The%20Home.png" 
+                 alt="The Home, a novel — Historical Drama by Frank R. Southers"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            
+            <div class="cover-fallback" style="display:none;">
+              <div class="cf-author">Frank R. Southers</div>
+              <div>
+                <div class="cf-title">The Home, a novel</div>
+                <div class="cf-rule"></div>
+                <div class="cf-sub">A Boy’s Struggle for Freedom</div>
+              </div>
+              <div class="cf-sub">Historical Drama</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Details Column -->
+        <div class="bh-content">
+          <div class="bh-eyebrow">Historical Drama · Published 2019 / 2026</div>
+          <h1 class="bh-title" id="bookTitle">The Home, a novel</h1>
+          <div class="bh-tagline">Set from May 1951 to July 1952 — thirteen-year-old Johnny Porter’s unforgettable journey through institutional loneliness, poverty, and the fight for his own future.</div>
+
+          <div class="bh-chips">
+            <span class="chip">Drama</span>
+            <span class="chip">Coming-of-Age</span>
+            <span class="chip">1950s America</span>
+            <span class="chip">Institutional Life</span>
+            <span class="chip">Paperback &amp; Kindle</span>
+          </div>
+
+          <div class="bh-desc">
+            <p>In this deeply moving, cinematic historical drama, thirteen-year-old Johnny Porter finds himself trapped in an orphanage without a family. His father, probably dying of cancer, prepares to enter a nursing home and is terrified of leaving Johnny in the care of his mother, Mary Anthony, and her current dope-dealing lover.</p>
+            <p>Narrated in Johnny’s sharp, poignant, and resilient voice, <strong>The Home, a novel</strong> captures the raw reality of early-1950s institutional life—the bells, the whistles, the dread of being labeled an orphan—and the fierce inner spark required to survive.</p>
+          </div>
+
+          <div class="bh-quote">
+            “My father, probably dying of cancer, told me that he’s going in a nursing home and he’s very fearful for me to live with my mother and her current dope-dealing lover. He’s keeping all of his plans secret from my mother.”
+            <span style="display:block; font-size:0.8rem; margin-top:0.4rem; color:var(--gold); font-style:normal; letter-spacing:0.1em; text-transform:uppercase;">— Opening Line, Page 1</span>
+          </div>
+
+          <div class="bh-actions">
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-gold">
+              Buy on Amazon
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a href="contact.html" class="btn-outline-light">Request Signed Copy</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: STORY OVERVIEW & HISTORICAL SETTING -->
+    <section class="section-wrap" aria-labelledby="storyHeading">
+      <div class="editorial-grid">
+        
+        <div class="reveal">
+          <span class="sec-eyebrow">The Setting &amp; Conflict</span>
+          <h2 class="sec-title" id="storyHeading">May 1951 to July 1952: An Era of Hidden Hardship</h2>
+          <div class="gold-divider"></div>
+          <p class="lead-p">Set against the austere backdrop of post-war America between May 1951 and July 1952, <em>The Home, a novel</em> shines an unflinching light on the children who fell through the cracks of a rigid institutional system.</p>
+          <p class="body-p">Johnny Porter is neither delinquent nor abandoned by choice; he is a boy caught in the crosscurrents of family tragedy. When his ailing father arranges his admission to the Home to shield him from his mother's volatile world, Johnny must navigate a landscape governed by unbending rules, emotional distance, and the social stigma attached to institutionalized youth.</p>
+          <p class="body-p">Through it all, Johnny's intelligence, humor, and stubborn dignity turn a tale of institutional confinement into a resonant testament to youthful survival.</p>
+        </div>
+
+        <!-- AUTHENTIC EXCERPT: PAGE 132 -->
+        <div class="reveal">
+          <div class="excerpt-box">
+            <span class="excerpt-cite">Authentic Book Excerpt · Page 132</span>
+            <div class="excerpt-lines">
+              <p>“I’m stuck in an orphan’s home with less than ten dollars in my wallet and with almost twenty-two dollars in an envelope</p>
+              <p>I hate being labeled an orphan.</p>
+              <p>I hate belonging to nobody.</p>
+              <p>I hate being in an institution.</p>
+              <p>I hate being forced to obey all the infinite rules and regulations.</p>
+              <p>I hate my loss of freedom.</p>
+              <p>I hate being controlled by a whistle or a bell like a mongrel dog.</p>
+              <p>I hate being a freak.</p>
+              <p>I hate having no family.</p>
+              <p>I hate being alone in the world.</p>
+              <p>I hate being a ‘nobody’.</p>
+              <p>I hate being downhearted.</p>
+              <p>I hate being at the Home.</p>
+              <p>I hate being stigmatized as an orphan.</p>
+              <p>And worse, I hate not being just poor, but dreadfully poor.”</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION: KEY CHARACTERS -->
+    <section class="band-cream" aria-labelledby="charHeading">
+      <div class="section-wrap">
+        <div class="reveal">
+          <span class="sec-eyebrow">The Cast</span>
+          <h2 class="sec-title" id="charHeading">Characters of The Home</h2>
+          <div class="gold-divider"></div>
+          <p class="lead-p">The human world of Johnny Porter’s confinement is populated by complex figures of authority, family, and companionship.</p>
+        </div>
+
+        <div class="char-grid reveal">
+          
+          <div class="char-card">
+            <div class="char-role">Protagonist &amp; Narrator</div>
+            <h3 class="char-name">Johnny Porter</h3>
+            <p class="char-desc">Thirteen years old, observant, articulate, and fiercely protective of his own humanity. Johnny's candid narration captures the loneliness of institutional life without ever succumbing to self-pity.</p>
+          </div>
+
+          <div class="char-card">
+            <div class="char-role">Johnny’s Mother</div>
+            <h3 class="char-name">Mary Anthony</h3>
+            <p class="char-desc">Johnny’s estranged mother, whose chaotic lifestyle and relationship with her current dope-dealing lover prompt Johnny's dying father to arrange his secret admission to the Home.</p>
+          </div>
+
+          <div class="char-card">
+            <div class="char-role">Institutional Authority</div>
+            <h3 class="char-name">Mother Mary Elizabeth</h3>
+            <p class="char-desc">The formidable head of the institution, embodying the strict discipline, rigid schedules, and austere moral framework of early-1950s orphan care.</p>
+          </div>
+
+          <div class="char-card">
+            <div class="char-role">Mentor &amp; Confidant</div>
+            <h3 class="char-name">Bill Sparkle</h3>
+            <p class="char-desc">A key figure whose presence in Johnny’s orbit offers a rare glimpse of genuine encouragement, practical counsel, and human connection within the institution.</p>
+          </div>
+
+          <div class="char-card">
+            <div class="char-role">Supporting Figure</div>
+            <h3 class="char-name">Sister Innocentia</h3>
+            <p class="char-desc">A member of the Home's staff whose interactions with the boys reflect the quiet tensions between institutional duty and individual compassion.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: INDEPENDENT REVIEW SPOTLIGHT -->
+    <section class="band-parchment" aria-labelledby="revHeading">
+      <div class="section-wrap">
+        <div class="reveal">
+          <span class="sec-eyebrow" style="color:var(--parchment-ink);">Independent Critical Reception</span>
+          <h2 class="sec-title" id="revHeading" style="color:var(--parchment-ink);">From the Literary Community</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="review-card reveal">
+          <div class="rev-stars">★ ★ ★ ☆ (3 of 4 Stars)</div>
+          <p class="rev-quote">
+            “An evocative, emotionally grounded portrayal of a young boy navigating the harsh realities of mid-century institutional care. Johnny Porter's voice is authentic, memorable, and deeply poignant.”
+          </p>
+          <div class="rev-meta">
+            <div>
+              <span class="rev-source">OnlineBookClub.org</span> · Reviewed by Julehart1
+            </div>
+            <div>Published November 20, 2019</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: BIBLIOGRAPHIC RECORD -->
+    <section class="section-wrap" aria-labelledby="specHeading">
+      <div class="editorial-grid">
+        
+        <div class="reveal">
+          <span class="sec-eyebrow">Publication Details</span>
+          <h2 class="sec-title" id="specHeading">Book Specifications</h2>
+          <div class="gold-divider"></div>
+          <p class="body-p">Originally published in 2019 and revised in 2026, <em>The Home, a novel</em> remains one of Frank R. Southers’ most deeply felt and distinctive narrative achievements, stepping outside the courtroom to examine childhood resilience with cinematic clarity.</p>
+          
+          <div style="margin-top:1.5rem;">
+            <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-gold">
+              Order via Amazon Author Store &rarr;
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="details-box">
+            <dl class="details-grid">
+              <div class="detail-row">
+                <dt>Exact Title</dt>
+                <dd>The Home, a novel</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Author</dt>
+                <dd>Frank R. Southers</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Publication Years</dt>
+                <dd>2019 &amp; 2026</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Genre</dt>
+                <dd>Historical Drama / Coming-of-Age</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Time Period</dt>
+                <dd>May 1951 – July 1952</dd>
+              </div>
+              <div class="detail-row">
+                <dt>ISBN</dt>
+                <dd>ISBN not yet supplied</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Language</dt>
+                <dd>English</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Formats</dt>
+                <dd>Paperback, Kindle Edition</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SIGNED COPIES ENQUIRY BAND -->
+    <section class="signed-band" aria-labelledby="signedHeading">
+      <div class="signed-inner reveal">
+        <h2 class="signed-title" id="signedHeading">Enquire About a Signed or Inscribed Copy</h2>
+        <p class="signed-desc">Personalized and author-signed copies of <em>The Home, a novel</em> may be requested directly. Enquiries regarding pricing, packaging, and postal options are welcomed.</p>
+        <a href="contact.html" class="btn-gold">Contact for Signed Copies</a>
+      </div>
+    </section>
+
+    <!-- BOOK PAGER (PREVIOUS / NEXT) -->
+    <nav class="book-pager" aria-label="Book Navigation">
+      <div class="pager-inner">
+        <a href="escape-from-apartheid.html" class="pager-btn prev">
+          <div style="font-size:1.4rem; color:var(--gold);">&larr;</div>
+          <div>
+            <div class="pager-label">Previous Title</div>
+            <div class="pager-title">Escape from Apartheid (2018)</div>
+          </div>
+        </a>
+
+        <a href="lawyer-short-stories.html" class="pager-btn next">
+          <div>
+            <div class="pager-label">Next Title</div>
+            <div class="pager-title">Lawyer Short Stories (2020)</div>
+          </div>
+          <div style="font-size:1.4rem; color:var(--gold);">&rarr;</div>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Decorative Eyeglass Animation -->
+    <div class="glasses-wrap" aria-hidden="true">
+      <svg class="glasses-svg" viewBox="0 0 100 36">
+        <circle cx="26" cy="18" r="14"/>
+        <circle cx="74" cy="18" r="14"/>
+        <path d="M40 18 Q50 12 60 18"/>
+        <path d="M12 18 L2 14"/>
+        <path d="M88 18 L98 14"/>
+      </svg>
+    </div>
+
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <div class="wordmark">
+          <span class="wm-name">Frank R. Southers</span>
+          <span class="wm-div"></span>
+          <span class="wm-role">Author</span>
+        </div>
+        <p class="footer-about">
+          Frank R. Southers is an American author of legal thrillers, historical fiction, coming-of-age drama, and short stories. A distinguished former trial attorney and longtime law professor, his writing combines authentic courtroom drama with deep moral curiosity.
+        </p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook (Author Profile Placeholder)">
+            <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok (Author Profile Placeholder)">
+            <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.41a6.33 6.33 0 0 0-.86-.06 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V9.08a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.51z"/></svg>
+          </a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X / Twitter (Author Profile Placeholder)">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="footer-heading">Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Frank</a></li>
+          <li><a href="books.html">All 12 Books</a></li>
+          <li><a href="reviews.html">Reader &amp; Editorial Reviews</a></li>
+          <li><a href="news-events.html">News &amp; Events</a></li>
+          <li><a href="faq.html">Frequently Asked Questions</a></li>
+          <li><a href="contact.html">Contact Author</a></li>
+        </ul>
+      </div>
+
+      <!-- Featured Works -->
+      <div>
+        <h4 class="footer-heading">Featured Works</h4>
+        <ul class="footer-links">
+          <li><a href="grievance-committee.html">The Grievance Committee</a></li>
+          <li><a href="escape-from-apartheid.html">Escape from Apartheid</a></li>
+          <li><a href="the-home.html">The Home, a novel</a></li>
+          <li><a href="lawyer-short-stories.html">Lawyer Short Stories</a></li>
+          <li><a href="persons-of-interest.html">Persons of Interest</a></li>
+          <li><a href="surprises.html">Surprises (2026 Release)</a></li>
+        </ul>
+      </div>
+
+      <!-- Purchase / Contact Column -->
+      <div>
+        <h4 class="footer-heading">Acquire Books</h4>
+        <p style="font-size:0.88rem; color:var(--cream); margin-bottom:1rem; line-height:1.6;">
+          All twelve titles are available in paperback and Kindle editions via the official Amazon Author Store.
+        </p>
+        <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="btn-gold" 
+           style="font-size:0.8rem; padding:0.6rem 1.2rem;">
+          Amazon Author Store &rarr;
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <div>&copy; 2026 Frank R. Southers. All Rights Reserved.</div>
+      <div class="sig">Frank R. Southers, Author</div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       EMBEDDED JAVASCRIPT
+       ========================================================================== -->
+  <script>
+    (function() {
+      'use strict';
+
+      // 1. Page Preloader
+      window.addEventListener('load', function() {
+        const loader = document.getElementById('loader');
+        setTimeout(function() {
+          if (loader) {
+            loader.classList.add('hidden');
+          }
+          document.body.classList.add('loaded');
+        }, 300);
+      });
+
+      // Preloader failsafe
+      setTimeout(function() {
+        const loader = document.getElementById('loader');
+        if (loader && !loader.classList.contains('hidden')) {
+          loader.classList.add('hidden');
+          document.body.classList.add('loaded');
+        }
+      }, 2800);
+
+      // 2. Fixed Header Scroll Effect
+      const header = document.getElementById('siteHeader');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 40) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }, { passive: true });
+
+      // 3. Books Dropdown Toggle (Desktop)
+      const dropBtn = document.getElementById('dropBtn');
+      const dropPanel = document.getElementById('dropPanel');
+
+      if (dropBtn && dropPanel) {
+        dropBtn.addEventListener('click', function(e) {
+          e.stopPropagation();
+          const isExpanded = dropBtn.getAttribute('aria-expanded') === 'true';
+          dropBtn.setAttribute('aria-expanded', !isExpanded);
+          dropBtn.classList.toggle('active');
+          dropPanel.classList.toggle('show');
+        });
+
+        document.addEventListener('click', function(e) {
+          if (!dropPanel.contains(e.target) && e.target !== dropBtn) {
+            dropBtn.setAttribute('aria-expanded', 'false');
+            dropBtn.classList.remove('active');
+            dropPanel.classList.remove('show');
+          }
+        });
+
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape') {
+            dropBtn.setAttribute('aria-expanded', 'false');
+            dropBtn.classList.remove('active');
+            dropPanel.classList.remove('show');
+          }
+        });
+      }
+
+      // 4. Mobile Menu Drawer
+      const burgerBtn = document.getElementById('burgerBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      const mnBooksToggle = document.getElementById('mnBooksToggle');
+      const mnBooksSub = document.getElementById('mnBooksSub');
+      const mnPlus = document.getElementById('mnPlus');
+
+      if (burgerBtn && mobileNav) {
+        burgerBtn.addEventListener('click', function() {
+          const isOpen = burgerBtn.classList.contains('open');
+          burgerBtn.classList.toggle('open');
+          mobileNav.classList.toggle('open');
+          document.body.classList.toggle('no-scroll', !isOpen);
+          burgerBtn.setAttribute('aria-expanded', !isOpen);
+          mobileNav.setAttribute('aria-hidden', isOpen);
+        });
+
+        if (mnBooksToggle && mnBooksSub) {
+          mnBooksToggle.addEventListener('click', function() {
+            mnBooksSub.classList.toggle('open');
+            mnPlus.textContent = mnBooksSub.classList.contains('open') ? '−' : '+';
+          });
+        }
+      }
+
+      // 5. Scroll Reveal IntersectionObserver
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver(function(entries, observer) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.1,
+          rootMargin: '0px 0px -40px 0px'
+        });
+
+        reveals.forEach(function(el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        reveals.forEach(function(el) {
+          el.classList.add('active');
+        });
+      }
+
+    })();
+  </script>
+</body>
+</html>

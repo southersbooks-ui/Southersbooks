@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Frank R. Southers | Biography of the American Author and Lawyer</title>
+<meta name="description" content="The biography of Frank R. Southers — San Antonio-born author, St. Mary's Law School graduate at 22, trial lawyer of more than fifty jury trials, Adjunct Law Professor and author of twelve books.">
+<meta name="author" content="Frank R. Southers">
+<meta property="og:title" content="About Frank R. Southers">
+<meta property="og:description" content="The life and career of Frank R. Southers — from San Antonio to the courtroom to twelve published books.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============ FRANK R. SOUTHERS — ABOUT ============ */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --midnight:#091C3A;--midnight-2:#0D2547;--sapphire:#164E91;--gold:#D4AF37;--gold-soft:#E6CE85;
+  --white:#FFFFFF;--ink:#1A2436;--slate:#4A5568;--slate-soft:#6B7280;--line:#E3E0D6;--cream:#FAF7F0;
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Lato','Segoe UI',Helvetica,Arial,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.75;overflow-x:hidden;opacity:0;transition:opacity .7s ease}
+body.loaded{opacity:1}
+img{max-width:100%;display:block}
+a{color:var(--sapphire);text-decoration:none;transition:color .25s}
+a:hover{color:var(--gold)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.25}
+::selection{background:var(--gold);color:var(--midnight)}
+
+/* Loading screen */
+#loader{position:fixed;inset:0;z-index:9999;background:var(--midnight);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;transition:opacity .7s ease,visibility .7s}
+#loader.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader-rule{width:46px;height:1px;background:var(--gold);opacity:.85}
+.loader-name{font-family:var(--serif);font-size:clamp(1.4rem,4vw,2.2rem);letter-spacing:.22em;color:var(--white);text-align:center;padding:0 1rem;font-weight:600}
+.loader-role{font-family:var(--sans);font-weight:700;font-size:.68rem;letter-spacing:.55em;color:var(--gold);text-transform:uppercase;padding-left:.55em}
+.loader-bar{width:150px;height:2px;background:rgba(212,175,55,.18);overflow:hidden;margin-top:.6rem}
+.loader-bar i{display:block;height:100%;width:40%;background:var(--gold);animation:loadSlide 1.2s ease-in-out infinite}
+@keyframes loadSlide{0%{transform:translateX(-110%)}100%{transform:translateX(400%)}}
+
+/* Header / nav */
+header.site-header{position:fixed;top:0;left:0;right:0;z-index:900;background:var(--midnight);border-bottom:1px solid rgba(212,175,55,.35);transition:box-shadow .3s,background .3s}
+header.site-header.scrolled{box-shadow:0 6px 24px rgba(0,0,0,.35);background:rgba(9,28,58,.97)}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;min-height:76px}
+.wordmark{display:flex;align-items:baseline;gap:.65rem;text-decoration:none}
+.wordmark:hover{color:inherit}
+.wm-name{font-family:var(--serif);font-size:1.3rem;font-weight:600;color:var(--white);letter-spacing:.03em;white-space:nowrap}
+.wm-div{width:1px;height:1.05rem;background:var(--gold);align-self:center}
+.wm-role{font-size:.62rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);padding-left:.1em}
+nav.main-nav ul{list-style:none;display:flex;align-items:center;gap:.35rem}
+nav.main-nav a,nav.main-nav button{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.82);background:none;border:none;cursor:pointer;padding:.65rem .8rem;position:relative}
+nav.main-nav a:hover,nav.main-nav button:hover{color:var(--gold-soft)}
+nav.main-nav a::after,nav.main-nav button::after{content:"";position:absolute;left:.8rem;right:.8rem;bottom:.35rem;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .28s ease}
+nav.main-nav a:hover::after,nav.main-nav button:hover::after{transform:scaleX(1)}
+nav.main-nav a.current{color:var(--gold)}
+nav.main-nav a.current::after{transform:scaleX(1)}
+.has-drop{position:relative}
+.drop-panel{position:absolute;top:100%;left:50%;transform:translateX(-50%) translateY(8px);background:var(--midnight-2);border:1px solid rgba(212,175,55,.4);border-top:2px solid var(--gold);min-width:560px;padding:1.4rem 1.6rem;opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;display:grid;grid-template-columns:1fr 1fr;gap:.15rem 2rem}
+.has-drop:hover .drop-panel,.has-drop.open .drop-panel,.has-drop:focus-within .drop-panel{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.drop-panel a{display:block;font-size:.78rem;font-weight:400;letter-spacing:.02em;text-transform:none;color:rgba(255,255,255,.88);padding:.42rem .5rem;border-bottom:1px solid rgba(255,255,255,.05);font-family:var(--serif)}
+.drop-panel a:hover{color:var(--gold-soft);background:rgba(212,175,55,.07)}
+.drop-panel a::after{display:none}
+.drop-all{grid-column:1/-1;margin-top:.9rem;text-align:center;border:1px solid var(--gold);color:var(--gold);font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;padding:.7rem}
+.drop-all:hover{background:var(--gold);color:var(--midnight)}
+.burger{display:none;flex-direction:column;gap:6px;background:none;border:none;cursor:pointer;padding:.6rem;z-index:960}
+.burger span{display:block;width:26px;height:2px;background:var(--gold);transition:transform .3s,opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mobile-nav{position:fixed;inset:0;z-index:950;background:var(--midnight);display:flex;align-items:flex-start;overflow-y:auto;padding:6.5rem 2rem 3rem;transform:translateX(100%);transition:transform .4s ease;visibility:hidden}
+.mobile-nav.open{transform:translateX(0);visibility:visible}
+.mobile-nav ul{list-style:none;width:100%}
+.mobile-nav .mn-link{display:block;font-family:var(--sans);font-size:.95rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.9);padding:.95rem 0;border-bottom:1px solid rgba(212,175,55,.22)}
+.mobile-nav .mn-link.current{color:var(--gold)}
+.mn-group-btn{width:100%;text-align:left;background:none;border:none;border-bottom:1px solid rgba(212,175,55,.22);color:rgba(255,255,255,.9);font-family:var(--sans);font-size:.95rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:.95rem 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.mn-sub{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.mn-sub.open{max-height:640px}
+.mn-sub a{display:block;font-family:var(--serif);font-size:.92rem;color:rgba(255,255,255,.78);padding:.5rem 0 .5rem 1rem;border-bottom:1px solid rgba(255,255,255,.06)}
+.mn-sub a:hover{color:var(--gold-soft)}
+body.no-scroll{overflow:hidden}
+
+/* Shared */
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--sapphire);padding-left:.4em;margin-bottom:1rem}
+.dark .eyebrow{color:var(--gold)}
+.section{padding:6rem 2rem}
+.section-inner{max-width:1100px;margin:0 auto}
+.ornament{display:flex;align-items:center;justify-content:center;gap:.8rem;margin:1.6rem auto}
+.ornament.left{justify-content:flex-start;margin:1.6rem 0}
+.orn-line{width:70px;height:1px;background:var(--gold)}
+.orn-diamond{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+h2.section-title{font-size:clamp(1.9rem,3.6vw,2.7rem);text-align:center;color:var(--midnight)}
+.dark h2.section-title{color:var(--white)}
+.btn{display:inline-block;font-family:var(--sans);font-size:.74rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;padding:1rem 2.1rem;border:1px solid var(--gold);cursor:pointer;transition:all .3s ease;text-align:center}
+.btn-gold{background:var(--gold);color:var(--midnight)}
+.btn-gold:hover{background:var(--gold-soft);border-color:var(--gold-soft);color:var(--midnight);transform:translateY(-2px);box-shadow:0 10px 22px rgba(212,175,55,.28)}
+.btn-outline-ink{background:transparent;color:var(--midnight);border-color:var(--midnight)}
+.btn-outline-ink:hover{background:var(--midnight);color:var(--white);border-color:var(--midnight)}
+.btn-outline-gold{background:transparent;color:var(--gold)}
+.btn-outline-gold:hover{background:var(--gold);color:var(--midnight)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Page hero */
+.page-hero{background:var(--midnight);color:var(--white);padding:9.5rem 2rem 6.5rem;text-align:center;position:relative;overflow:hidden}
+.page-hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(212,175,55,.045) 0 1px,transparent 1px 14px)}
+.page-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.page-hero .ph-inner{position:relative;max-width:800px;margin:0 auto}
+.page-hero .eyebrow{color:var(--gold)}
+.page-hero h1{font-size:clamp(2.3rem,5vw,3.6rem);color:var(--white)}
+.page-hero p{color:rgba(255,255,255,.78);margin-top:1.2rem;max-width:58ch;margin-left:auto;margin-right:auto;font-weight:300}
+
+/* Biography */
+.bio-layout{display:grid;grid-template-columns:.8fr 1.3fr;gap:4.5rem;align-items:start}
+.bio-portrait{position:sticky;top:110px}
+.bio-portrait::before{content:"";position:absolute;top:-16px;left:-16px;width:100%;height:100%;border:1px solid var(--gold);z-index:0}
+.pf-inner{position:relative;z-index:1;border:1px solid var(--gold);padding:9px;background:var(--white);width:100%}
+.pf-inner img{aspect-ratio:4/5;object-fit:cover}
+.pf-inner img.hidden-img{display:none}
+.pf-fallback{display:none;aspect-ratio:4/5;flex-direction:column;align-items:center;justify-content:center;gap:1rem;background:var(--midnight-2);text-align:center;padding:2rem}
+.pf-inner.no-img .pf-fallback{display:flex}
+.pf-mono{font-family:var(--serif);font-size:2.6rem;color:var(--gold);border:1px solid rgba(212,175,55,.5);width:88px;height:88px;display:flex;align-items:center;justify-content:center}
+.pf-cap{font-size:.6rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.65);line-height:2}
+.pf-caption{display:block;text-align:center;margin-top:1.2rem;font-family:var(--serif);font-style:italic;color:var(--slate);font-size:.95rem}
+.bio-text h2{text-align:left;font-size:clamp(1.8rem,3vw,2.4rem)}
+.bio-text .eyebrow{text-align:left}
+.bio-lead{font-size:1.12rem;color:var(--ink);border-left:3px solid var(--gold);padding-left:1.5rem;margin-top:1.6rem;font-weight:400}
+.bio-text p{color:var(--slate);margin-top:1.3rem}
+.callout{background:var(--cream);border:1px solid var(--line);border-left:4px solid var(--gold);padding:1.8rem 2rem;margin-top:2.2rem}
+.callout h3{font-size:1.15rem;color:var(--midnight)}
+.callout p{margin-top:.8rem;color:var(--ink);font-size:1.02rem}
+.callout .note{font-size:.8rem;color:var(--slate-soft);margin-top:1rem;font-style:italic}
+.cert-box{margin-top:2.2rem;background:var(--midnight);color:var(--white);border:1px solid var(--gold);padding:2rem 2.2rem;text-align:center;position:relative}
+.cert-box::before{content:"";position:absolute;inset:7px;border:1px solid rgba(212,175,55,.45);pointer-events:none}
+.cert-box .cert-kicker{font-size:.64rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--gold)}
+.cert-box p{font-family:var(--serif);font-size:1.2rem;color:var(--white);margin-top:1rem;line-height:1.5}
+.glasses{margin:1.6rem 0 0;animation:glassesGlint 5s ease-in-out infinite}
+@keyframes glassesGlint{0%,100%{transform:rotate(0)}12%{transform:rotate(-3deg)}24%{transform:rotate(3deg)}36%{transform:rotate(0)}}
+
+/* Achievements ledger */
+.ledger{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ledger-list{max-width:860px;margin:3rem auto 0;list-style:none}
+.ledger-list li{display:grid;grid-template-columns:80px 1fr;gap:2rem;align-items:baseline;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.ledger-list li:last-child{border-bottom:none}
+.ledger-num{font-family:var(--serif);font-size:1.6rem;color:var(--gold);font-weight:600;letter-spacing:.08em}
+.ledger-list p{color:var(--ink);font-size:1.02rem}
+.ledger-note{text-align:center;font-size:.82rem;color:var(--slate-soft);margin-top:2.2rem;max-width:620px;margin-left:auto;margin-right:auto}
+
+/* Prose sections */
+.prose h2{text-align:left;font-size:clamp(1.8rem,3vw,2.3rem);margin-top:2.8rem}
+.prose h2:first-child{margin-top:0}
+.prose .eyebrow{text-align:left}
+.prose p{color:var(--slate);margin-top:1.2rem;max-width:70ch}
+.desk-book{margin-top:1.8rem;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--gold);padding:2rem;display:grid;grid-template-columns:auto 1fr;gap:1.8rem;align-items:center;box-shadow:0 14px 32px rgba(9,28,58,.08)}
+.desk-spine{width:96px;height:140px;background:var(--midnight);border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:.5rem;padding:.8rem;text-align:center}
+.desk-spine span{font-size:.5rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.desk-spine strong{font-family:var(--serif);color:var(--white);font-size:.78rem;font-weight:600;line-height:1.35}
+
+/* Admired authors */
+.authors-flow{display:flex;flex-wrap:wrap;gap:.7rem .5rem;margin-top:2.4rem;justify-content:center;max-width:820px;margin-left:auto;margin-right:auto}
+.authors-flow span{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--midnight);border:1px solid var(--line);background:var(--white);padding:.55rem 1.2rem;transition:all .3s}
+.authors-flow span:hover{border-color:var(--gold);color:var(--sapphire);transform:translateY(-2px)}
+.authors-flow .sep{border:none;background:none;padding:.55rem .1rem;color:var(--gold)}
+.authors-note{text-align:center;font-size:.82rem;color:var(--slate-soft);margin-top:2.2rem;max-width:620px;margin-left:auto;margin-right:auto}
+
+/* Writing philosophy */
+.philosophy{background:linear-gradient(160deg,var(--midnight) 55%,var(--sapphire));color:var(--white);text-align:center;position:relative;overflow:hidden}
+.philosophy::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(65deg,rgba(212,175,55,.05) 0 1px,transparent 1px 18px)}
+.philosophy .section-inner{position:relative;max-width:820px}
+.philosophy .ph-mark{font-family:var(--serif);font-size:5rem;line-height:0;color:var(--gold);display:block;height:.5rem}
+.philosophy blockquote p{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,3.4vw,2.3rem);line-height:1.45;color:var(--white)}
+.philosophy .sig{font-size:.7rem;font-weight:700;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin-top:2rem;display:block}
+.signature{text-align:center;padding:4.5rem 2rem;background:var(--white)}
+.signature .sig-script{font-family:var(--serif);font-style:italic;font-size:clamp(1.9rem,4vw,2.7rem);color:var(--midnight)}
+.signature .sig-role{font-size:.7rem;font-weight:700;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin-top:.8rem;display:block}
+
+/* CTA */
+.final-cta{background:var(--midnight);color:var(--white);text-align:center;position:relative}
+.final-cta h2{color:var(--white);font-size:clamp(1.9rem,3.8vw,2.8rem)}
+.final-cta p{color:rgba(255,255,255,.78);max-width:52ch;margin:1.2rem auto 0;font-weight:300}
+.btn-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.4rem;justify-content:center}
+
+/* Footer */
+footer.site-footer{background:var(--midnight);color:rgba(255,255,255,.75);border-top:2px solid var(--gold)}
+.footer-inner{max-width:1160px;margin:0 auto;padding:4.5rem 2rem 0;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem}
+.f-brand .wm-name{font-size:1.5rem}
+.f-brand p{font-size:.9rem;margin-top:1.1rem;max-width:32ch;color:rgba(255,255,255,.6);font-weight:300}
+.f-col h3{font-size:.72rem;font-family:var(--sans);font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:1.3rem}
+.f-col ul{list-style:none}
+.f-col a{display:block;color:rgba(255,255,255,.72);font-size:.92rem;padding:.32rem 0;transition:color .25s,padding-left .25s}
+.f-col a:hover{color:var(--gold-soft);padding-left:.4rem}
+.f-email{color:var(--gold-soft)}
+.f-email:hover{color:var(--gold)}
+.social-row{display:flex;gap:.9rem;margin-top:1.4rem}
+.social-row a{width:42px;height:42px;border:1px solid rgba(212,175,55,.5);display:flex;align-items:center;justify-content:center;color:var(--gold);padding:0;transition:all .3s}
+.social-row a:hover{background:var(--gold);color:var(--midnight);transform:translateY(-3px)}
+.social-row svg{width:18px;height:18px;fill:currentColor}
+.f-amazon{margin-top:1.6rem;display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:.75rem 1.2rem}
+.f-amazon:hover{background:var(--gold);color:var(--midnight)}
+.footer-bottom{max-width:1160px;margin:3.5rem auto 0;padding:1.6rem 2rem;border-top:1px solid rgba(212,175,55,.25);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.78rem;color:rgba(255,255,255,.5)}
+.footer-bottom .sig{font-family:var(--serif);font-style:italic;color:var(--gold-soft)}
+
+@media(max-width:1024px){
+  .bio-layout{grid-template-columns:1fr;gap:3rem}
+  .bio-portrait{position:static;max-width:340px;margin:0 auto}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media(max-width:880px){
+  nav.main-nav{display:none}
+  .burger{display:flex}
+  .page-hero{padding:8rem 1.5rem 5rem}
+  .section{padding:4.5rem 1.25rem}
+  .drop-panel{display:none}
+}
+@media(max-width:600px){
+  .footer-inner{grid-template-columns:1fr}
+  .wm-name{font-size:1.05rem}
+  .btn{width:100%;padding:1rem 1.2rem}
+  .ledger-list li{grid-template-columns:52px 1fr;gap:1.1rem}
+  .desk-book{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .footer-bottom{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  body{opacity:1}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body data-page="about">
+
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-rule"></div>
+  <div class="loader-name">FRANK R. SOUTHERS</div>
+  <div class="loader-role">Author</div>
+  <div class="loader-bar"><i></i></div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="nav-inner">
+    <a href="index.html" class="wordmark" aria-label="Frank R. Southers, Author — Home">
+      <span class="wm-name">Frank R. Southers</span>
+      <span class="wm-div"></span>
+      <span class="wm-role">Author</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html" data-nav="index">Home</a></li>
+        <li><a href="about.html" data-nav="about">About</a></li>
+        <li class="has-drop" id="booksDrop">
+          <button id="dropBtn" aria-expanded="false" aria-controls="dropPanel">Books</button>
+          <div class="drop-panel" id="dropPanel">
+            <a href="grievance-committee.html">The Grievance Committee—Book One</a>
+            <a href="serious-mistake.html">A Serious Mistake</a>
+            <a href="to-get-even.html">To Get Even, a Novel</a>
+            <a href="lawyer-magic.html">Lawyer Magic</a>
+            <a href="senator-white.html">Senator White</a>
+            <a href="escape-from-apartheid.html">Escape from Apartheid</a>
+            <a href="the-home.html">The Home, a novel</a>
+            <a href="lawyer-short-stories.html">Lawyer Short Stories</a>
+            <a href="more-lawyer-short-stories.html">More Lawyer Short Stories</a>
+            <a href="persons-of-interest.html">Persons of Interest</a>
+            <a href="puppy-dog-tales.html">Puppy Dog Tales</a>
+            <a href="surprises.html">Surprises</a>
+            <a href="books.html" class="drop-all">View Complete Collection</a>
+          </div>
+        </li>
+        <li><a href="reviews.html" data-nav="reviews">Reviews</a></li>
+        <li><a href="news-events.html" data-nav="news">News &amp; Events</a></li>
+        <li><a href="faq.html" data-nav="faq">FAQ</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <ul>
+    <li><a href="index.html" class="mn-link" data-nav="index">Home</a></li>
+    <li><a href="about.html" class="mn-link" data-nav="about">About</a></li>
+    <li>
+      <button class="mn-group-btn" id="mnBooksBtn" aria-expanded="false" aria-controls="mnBooks">Books
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="#D4AF37" stroke-width="1.6"/></svg>
+      </button>
+      <div class="mn-sub" id="mnBooks">
+        <a href="grievance-committee.html">The Grievance Committee—Book One</a>
+        <a href="serious-mistake.html">A Serious Mistake</a>
+        <a href="to-get-even.html">To Get Even, a Novel</a>
+        <a href="lawyer-magic.html">Lawyer Magic</a>
+        <a href="senator-white.html">Senator White</a>
+        <a href="escape-from-apartheid.html">Escape from Apartheid</a>
+        <a href="the-home.html">The Home, a novel</a>
+        <a href="lawyer-short-stories.html">Lawyer Short Stories</a>
+        <a href="more-lawyer-short-stories.html">More Lawyer Short Stories</a>
+        <a href="persons-of-interest.html">Persons of Interest</a>
+        <a href="puppy-dog-tales.html">Puppy Dog Tales</a>
+        <a href="surprises.html">Surprises</a>
+        <a href="books.html" style="color:#D4AF37;font-weight:700">View Complete Collection →</a>
+      </div>
+    </li>
+    <li><a href="reviews.html" class="mn-link" data-nav="reviews">Reviews</a></li>
+    <li><a href="news-events.html" class="mn-link" data-nav="news">News &amp; Events</a></li>
+    <li><a href="faq.html" class="mn-link" data-nav="faq">FAQ</a></li>
+    <li><a href="contact.html" class="mn-link" data-nav="contact">Contact</a></li>
+  </ul>
+</div>
+
+<main>
+<!-- Page hero -->
+<section class="page-hero">
+  <div class="ph-inner">
+    <p class="eyebrow">The Man Behind The Stories</p>
+    <h1>About the Author</h1>
+    <p>Lawyer, educator, student of history — and above all, storyteller. The life and career of Frank R. Southers.</p>
+  </div>
+</section>
+
+<!-- Biography -->
+<section class="section">
+  <div class="section-inner bio-layout">
+    <div class="bio-portrait reveal">
+      <div class="pf-inner" id="portraitBox">
+        <!-- Author portrait: real photograph (frank.png) to be added to this folder. -->
+        <img src="frank.png" alt="Portrait of American author Frank R. Southers"
+             onload="this.parentElement.classList.add('done')"
+             onerror="this.onerror=null;this.classList.add('hidden-img');this.parentElement.classList.add('no-img')">
+        <div class="pf-fallback">
+          <span class="pf-mono">FRS</span>
+          <span class="pf-cap">Author Portrait<br>To Be Supplied</span>
+        </div>
+      </div>
+      <span class="pf-caption">Frank R. Southers, Author</span>
+    </div>
+
+    <div class="bio-text">
+      <p class="eyebrow reveal">Biography</p>
+      <h2 class="reveal">A Life in Law &amp; Letters</h2>
+      <div class="ornament left reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+      <!-- Subtle eyeglass-inspired decorative animation -->
+      <svg class="glasses reveal" width="86" height="30" viewBox="0 0 86 30" aria-hidden="true">
+        <circle cx="18" cy="15" r="11" fill="none" stroke="#D4AF37" stroke-width="1.6"/>
+        <circle cx="68" cy="15" r="11" fill="none" stroke="#D4AF37" stroke-width="1.6"/>
+        <path d="M29 15 Q43 6 57 15" fill="none" stroke="#D4AF37" stroke-width="1.6"/>
+        <path d="M7 12 L1 9 M79 12 L85 9" stroke="#D4AF37" stroke-width="1.6"/>
+      </svg>
+
+      <p class="bio-lead reveal">Frank R. Southers is a lawyer and author who previously worked as a trial lawyer. His legal career included extensive courtroom experience, professional service and legal education. Although he is no longer practising law or trying cases, his legal background continues to inform and enrich his writing.</p>
+
+      <p class="reveal">Frank R. Southers was born in San Antonio, Texas. He earned a Bachelor of Arts degree in English and graduated from St.&nbsp;Mary&rsquo;s Law School at the age of 22. His interest in fiction began during his college English classes and continued through his law school years.</p>
+
+      <p class="reveal">Frank is still a lawyer, but he is not currently practising law or trying cases. He <em>was</em> a trial lawyer during his legal career. While working full-time as a lawyer, he also taught part-time as an Adjunct Law Professor for twenty years. He served ten years on the San Antonio Grievance Committee, including six years as its Chairperson, and was an ABOTA Advocate — a member of the American Board of Trial Advocates. He also led legal study tours of South Africa for American judges and lawyers.</p>
+
+      <p class="reveal">His professional legal experience and observations have provided material and inspiration for his fiction.</p>
+
+      <!-- The Courtroom -->
+      <div class="callout reveal">
+        <h3>The Courtroom</h3>
+        <p>&ldquo;During Frank&rsquo;s legal career, he has handled personal injury and death matters, contracts, domestic relations, election contests, will contests and probate, and criminal cases — a career spanning more than fifty jury trials.&rdquo;</p>
+        <p class="note">This paragraph describes Frank&rsquo;s previous legal experience. It is presented as professional background, not as an indication that he currently tries cases.</p>
+      </div>
+
+      <!-- Professional certification -->
+      <div class="cert-box reveal">
+        <span class="cert-kicker">Professional Certification</span>
+        <p>Frank R. Southers was also certified as a Personal Injury Trial Specialist by the Texas Board of Legal Specialization.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Professional achievements ledger -->
+<section class="section ledger">
+  <div class="section-inner">
+    <p class="eyebrow reveal" style="text-align:center">Professional Achievements</p>
+    <h2 class="section-title reveal">A Career of Distinction</h2>
+    <div class="ornament reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+    <ol class="ledger-list">
+      <li class="reveal"><span class="ledger-num">I.</span><p>Graduated from St.&nbsp;Mary&rsquo;s Law School at the age of 22.</p></li>
+      <li class="reveal"><span class="ledger-num">II.</span><p>More than fifty jury trials during his legal career.</p></li>
+      <li class="reveal"><span class="ledger-num">III.</span><p>Ten years of service on the San Antonio Grievance Committee.</p></li>
+      <li class="reveal"><span class="ledger-num">IV.</span><p>Six years as Chairperson of the Grievance Committee.</p></li>
+      <li class="reveal"><span class="ledger-num">V.</span><p>ABOTA Advocate — American Board of Trial Advocates.</p></li>
+      <li class="reveal"><span class="ledger-num">VI.</span><p>Twenty years as a part-time Adjunct Law Professor.</p></li>
+      <li class="reveal"><span class="ledger-num">VII.</span><p>Led legal study tours of South Africa for American judges and lawyers.</p></li>
+      <li class="reveal"><span class="ledger-num">VIII.</span><p>Certified as a Personal Injury Trial Specialist by the Texas Board of Legal Specialization.</p></li>
+    </ol>
+    <p class="ledger-note reveal">The trial and courtroom achievements listed above reflect Frank&rsquo;s professional legal career and past experience. They are not current activities.</p>
+  </div>
+</section>
+
+<!-- Writing journey -->
+<section class="section">
+  <div class="section-inner prose">
+    <p class="eyebrow reveal">The Writing Journey</p>
+    <h2 class="reveal">Before the Novels</h2>
+    <div class="ornament left reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+    <p class="reveal">Frank&rsquo;s writing career began long before his novels, with legal articles and legal reference writing that grew directly out of his professional life.</p>
+    <p class="reveal">St.&nbsp;Mary&rsquo;s Law School hired Frank to teach Workers&rsquo; Compensation. At the time, there was no suitable Texas course textbook for the subject. This led to his involvement in co-authoring <em>The Texas Workers&rsquo; Compensation Desk Book</em> with another lawyer, and the book was used as the coursebook for his St.&nbsp;Mary&rsquo;s Law School classes.</p>
+
+    <div class="desk-book reveal">
+      <div class="desk-spine">
+        <span>Frank R. Southers</span>
+        <strong>The Texas Workers&rsquo; Compensation Desk Book</strong>
+      </div>
+      <div>
+        <h3 style="font-size:1.2rem;color:var(--midnight)">The Texas Workers&rsquo; Compensation Desk Book</h3>
+        <p style="color:var(--slate);margin-top:.6rem;font-size:.95rem">Co-authored with another lawyer and adopted as the coursebook for Frank&rsquo;s Workers&rsquo; Compensation classes at St.&nbsp;Mary&rsquo;s Law School — his first experience of writing for publication.</p>
+      </div>
+    </div>
+
+    <h2 class="reveal">From Legal Writing to Fiction</h2>
+    <div class="ornament left reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+    <p class="reveal">Frank&rsquo;s early interest in fiction developed during his English studies and law school years, while his legal writing and professional experience provided a foundation for his later novels.</p>
+    <p class="reveal">At the 2009 Austin Writers&rsquo; Conference, a New York literary agent read <em>The Grievance Committee—Book One</em> and presented it to a publisher. After reviewing the proposed publishing contract and deciding that its terms favoured the publishing company, Frank chose to self-publish.</p>
+  </div>
+</section>
+
+<!-- Admired authors -->
+<section class="section" style="background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="section-inner">
+    <p class="eyebrow reveal" style="text-align:center">Influences</p>
+    <h2 class="section-title reveal">Authors Whose Work He Admires</h2>
+    <div class="ornament reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+    <div class="authors-flow reveal">
+      <span>Scott Turow</span><span>John Grisham</span><span>William Faulkner</span><span>Kurt Vonnegut</span><span>Jodi Picoult</span><span>Gore Vidal</span><span>Ken Follett</span><span>Cormac McCarthy</span><span>John Irving</span><span>Ernest Hemingway</span><span>Margaret Atwood</span><span>Larry McMurtry</span><span>John Updike</span>
+    </div>
+    <p class="authors-note reveal">These are writers whose work Frank R. Southers admires. No endorsement of Frank&rsquo;s books, and no collaboration with any of these authors, is implied.</p>
+  </div>
+</section>
+
+<!-- Writing philosophy -->
+<section class="section philosophy dark">
+  <div class="section-inner">
+    <p class="eyebrow reveal">Writing Philosophy</p>
+    <span class="ph-mark reveal">&ldquo;</span>
+    <blockquote class="reveal">
+      <p>Writing must entertain, educate, and stimulate intellectual curiosity.</p>
+    </blockquote>
+    <span class="sig reveal">— Frank R. Southers</span>
+  </div>
+</section>
+
+<!-- Signature -->
+<section class="signature">
+  <div class="reveal">
+    <p class="sig-script">Frank R. Southers, Author</p>
+    <span class="sig-role">San Antonio, Texas</span>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section final-cta dark">
+  <div class="section-inner">
+    <p class="eyebrow reveal">Continue Reading</p>
+    <h2 class="reveal">Twelve Books Awaiting Discovery</h2>
+    <div class="ornament reveal"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+    <p class="reveal">From the Grievance Committee to the orphanage of 1951 — explore the complete collection of Frank R. Southers.</p>
+    <div class="btn-row reveal">
+      <a href="books.html" class="btn btn-gold">Explore the Books</a>
+      <a href="contact.html" class="btn btn-outline-gold">Contact the Author</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="f-brand">
+      <a href="index.html" class="wordmark" style="display:inline-flex"><span class="wm-name">Frank R. Southers</span></a>
+      <p>Author of legal thrillers, historical fiction, drama and short stories. Twelve books, drawn from a lifetime of law and human observation.</p>
+    </div>
+    <div class="f-col">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="news-events.html">News &amp; Events</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h3>The Books</h3>
+      <ul>
+        <li><a href="grievance-committee.html">The Grievance Committee</a></li>
+        <li><a href="escape-from-apartheid.html">Escape from Apartheid</a></li>
+        <li><a href="the-home.html">The Home, a novel</a></li>
+        <li><a href="persons-of-interest.html">Persons of Interest</a></li>
+        <li><a href="surprises.html">Surprises</a></li>
+        <li><a href="books.html">All Twelve Books →</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:southersbooks@gmail.com" class="f-email">southersbooks@gmail.com</a></li></ul>
+      <!-- EDITABLE PLACEHOLDERS: replace each platform homepage URL below with
+           Frank's actual profile URL once it has been supplied. -->
+      <div class="social-row" aria-label="Social media">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook (profile URL to be supplied)" title="Facebook — profile URL to be supplied">
+          <svg viewBox="0 0 24 24"><path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok (profile URL to be supplied)" title="TikTok — profile URL to be supplied">
+          <svg viewBox="0 0 24 24"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.4c0 3.6-2.9 6.5-6.5 6.5S3.6 18.6 3.6 15s2.9-6.5 6.5-6.5c.4 0 .7 0 1.1.1v3.2c-.3-.1-.7-.2-1.1-.2-1.9 0-3.4 1.5-3.4 3.4s1.5 3.4 3.4 3.4 3.4-1.5 3.4-3.4V3h3.1z"/></svg>
+        </a>
+        <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X, formerly Twitter (profile URL to be supplied)" title="X — profile URL to be supplied">
+          <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.7 7.7L23 22h-6.8l-5-6.6L5.6 22H2.5l7.2-8.2L1.8 2h7l4.5 6 5.6-6zm-1.2 18h1.9L7.1 3.9H5.1L17.7 20z"/></svg>
+        </a>
+      </div>
+      <a class="f-amazon" href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&shoppingPortalEnabled=true" target="_blank" rel="noopener">Amazon Author Store</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Frank R. Southers. All Rights Reserved.</span>
+    <span class="sig">Frank R. Southers, Author</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Loading screen with failsafe */
+  var loader = document.getElementById('loader');
+  var loaderDone = false;
+  function hideLoader(){
+    if(loaderDone || !loader) return;
+    loaderDone = true;
+    loader.classList.add('hidden');
+    setTimeout(function(){ if(loader && loader.parentNode){ loader.parentNode.removeChild(loader); } }, 800);
+  }
+  if(document.readyState === 'complete'){ setTimeout(hideLoader, 700); }
+  else { window.addEventListener('load', function(){ setTimeout(hideLoader, 500); }); }
+  setTimeout(hideLoader, 2800);
+  document.body.classList.add('loaded');
+
+  /* Header shadow */
+  var header = document.getElementById('siteHeader');
+  function onScroll(){ if(header){ header.classList.toggle('scrolled', window.scrollY > 24); } }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* Active nav */
+  var page = document.body.getAttribute('data-page');
+  document.querySelectorAll('[data-nav]').forEach(function(el){
+    if(el.getAttribute('data-nav') === page){ el.classList.add('current'); }
+  });
+
+  /* Books dropdown */
+  var dropWrap = document.getElementById('booksDrop');
+  var dropBtn  = document.getElementById('dropBtn');
+  if(dropWrap && dropBtn){
+    dropBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var open = dropWrap.classList.toggle('open');
+      dropBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    document.addEventListener('click', function(e){
+      if(!dropWrap.contains(e.target)){ dropWrap.classList.remove('open'); dropBtn.setAttribute('aria-expanded','false'); }
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ dropWrap.classList.remove('open'); dropBtn.setAttribute('aria-expanded','false'); }
+    });
+  }
+
+  /* Mobile menu */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  var mnBooksBtn = document.getElementById('mnBooksBtn');
+  var mnBooks = document.getElementById('mnBooks');
+  function setMenu(open){
+    if(!burger || !mobileNav) return;
+    burger.classList.toggle('open', open);
+    mobileNav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    mobileNav.setAttribute('aria-hidden', open ? 'false' : 'true');
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    document.body.classList.toggle('no-scroll', open);
+  }
+  if(burger && mobileNav){
+    burger.addEventListener('click', function(){ setMenu(!mobileNav.classList.contains('open')); });
+    mobileNav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && mobileNav.classList.contains('open')){ setMenu(false); }
+    });
+  }
+  if(mnBooksBtn && mnBooks){
+    mnBooksBtn.addEventListener('click', function(){
+      var open = mnBooks.classList.toggle('open');
+      mnBooksBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  /* Scroll reveal */
+  var revealEls = document.querySelectorAll('.reveal');
+  if(reduceMotion || !('IntersectionObserver' in window)){
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+      });
+    }, {threshold: 0.12, rootMargin: '0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>

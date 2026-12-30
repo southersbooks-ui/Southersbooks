@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frequently Asked Questions | Frank R. Southers, Author</title>
+  <meta name="description" content="Find answers to common questions about author Frank R. Southers, his legal career, his twelve published books, formats, ordering, and signed copies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --midnight: #091C3A;
+      --midnight-2: #0D2547;
+      --sapphire: #164E91;
+      --gold: #D4AF37;
+      --gold-soft: #E6CE85;
+      --gold-dim: #997D23;
+      --white: #FFFFFF;
+      --cream: #FAF7F0;
+      --cream-2: #F2EDE2;
+      --ink: #1A2436;
+      --slate: #4A5568;
+      --slate-soft: #6B7280;
+      --line: #E3E0D6;
+      --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      --sans: 'Lato', 'Segoe UI', Helvetica, Arial, sans-serif;
+      --shadow-sm: 0 4px 12px rgba(9, 28, 58, 0.06);
+      --shadow-md: 0 10px 28px rgba(9, 28, 58, 0.10);
+      --shadow-lg: 0 18px 42px rgba(9, 28, 58, 0.14);
+      --radius: 6px;
+      --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--sans);
+      color: var(--ink);
+      background-color: var(--white);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--sapphire); text-decoration: none; transition: var(--transition); }
+    a:hover { color: var(--gold-dim); }
+    img { max-width: 100%; height: auto; display: block; }
+    .container { width: 92%; max-width: 1180px; margin: 0 auto; }
+
+    /* LOADER */
+    #loader {
+      position: fixed; inset: 0; z-index: 9999;
+      background: var(--midnight);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+    }
+    .loader-icon { width: 72px; height: 32px; margin-bottom: 18px; }
+    .loader-icon svg { width: 100%; height: 100%; }
+    .loader-text {
+      font-family: var(--serif); color: var(--gold-soft); font-size: 1.15rem;
+      letter-spacing: 0.18em; text-transform: uppercase;
+    }
+    body.loaded #loader { opacity: 0; visibility: hidden; }
+
+    /* HEADER */
+    header.site-header {
+      position: sticky; top: 0; z-index: 1000;
+      background: var(--midnight);
+      border-bottom: 2px solid var(--gold);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0;
+    }
+    .brand-group { display: flex; flex-direction: column; }
+    .brand-title {
+      font-family: var(--serif); font-size: 1.55rem; font-weight: 700;
+      color: var(--white); letter-spacing: 0.04em; line-height: 1.15;
+    }
+    .brand-title span { color: var(--gold); }
+    .brand-sub {
+      font-family: var(--sans); font-size: 0.72rem; color: var(--gold-soft);
+      letter-spacing: 0.22em; text-transform: uppercase; font-weight: 400; margin-top: 2px;
+    }
+    .nav-desktop { display: flex; align-items: center; gap: 28px; }
+    .nav-link {
+      font-family: var(--sans); font-size: 0.9rem; font-weight: 700;
+      color: var(--white); text-transform: uppercase; letter-spacing: 0.08em;
+      position: relative; padding: 8px 0;
+    }
+    .nav-link::after {
+      content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px;
+      background: var(--gold); transition: var(--transition);
+    }
+    .nav-link:hover, .nav-link.current { color: var(--gold-soft); }
+    .nav-link:hover::after, .nav-link.current::after { width: 100%; }
+    
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-toggle { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+    .nav-dropdown-toggle svg { width: 10px; height: 10px; fill: currentColor; transition: var(--transition); }
+    .nav-dropdown:hover .nav-dropdown-toggle svg { transform: rotate(180deg); }
+    .dropdown-menu {
+      position: absolute; top: 100%; left: -20px; width: 290px;
+      background: var(--midnight-2); border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: var(--radius); box-shadow: var(--shadow-lg);
+      padding: 12px 0; opacity: 0; visibility: hidden; transform: translateY(10px);
+      transition: var(--transition); z-index: 100;
+    }
+    .nav-dropdown:hover .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+    .dropdown-item {
+      display: block; padding: 8px 20px; font-size: 0.85rem; color: var(--white);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      border-left: 2px solid transparent; transition: var(--transition);
+    }
+    .dropdown-item:hover {
+      background: rgba(212, 175, 55, 0.1); color: var(--gold-soft);
+      border-left-color: var(--gold); padding-left: 24px;
+    }
+    .dropdown-divider { height: 1px; background: rgba(212, 175, 55, 0.2); margin: 6px 0; }
+    .dropdown-featured { font-weight: 700; color: var(--gold-soft); }
+
+    .header-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--gold); color: var(--midnight); font-weight: 700;
+      font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em;
+      padding: 9px 18px; border-radius: var(--radius); transition: var(--transition);
+    }
+    .header-cta:hover { background: var(--gold-soft); color: var(--midnight); transform: translateY(-2px); }
+
+    .burger-btn { display: none; background: transparent; border: none; cursor: pointer; padding: 6px; }
+    .burger-btn span {
+      display: block; width: 26px; height: 2px; background: var(--white);
+      margin: 6px 0; transition: var(--transition);
+    }
+
+    /* MOBILE DRAWER */
+    .mobile-drawer {
+      position: fixed; top: 0; right: -100%; width: 84%; max-width: 340px; height: 100vh;
+      background: var(--midnight-2); border-left: 2px solid var(--gold);
+      z-index: 2000; padding: 30px 24px; display: flex; flex-direction: column;
+      box-shadow: -10px 0 30px rgba(0,0,0,0.5); transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      overflow-y: auto;
+    }
+    .mobile-drawer.open { right: 0; }
+    .drawer-close {
+      align-self: flex-end; background: transparent; border: none; color: var(--white);
+      font-size: 1.8rem; cursor: pointer; line-height: 1; margin-bottom: 24px;
+    }
+    .mobile-menu-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+    .mobile-menu-item a {
+      font-family: var(--serif); font-size: 1.15rem; color: var(--white);
+      display: block; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .mobile-menu-item a.current { color: var(--gold-soft); }
+    .mobile-submenu-toggle {
+      display: flex; align-items: center; justify-content: space-between;
+      font-family: var(--serif); font-size: 1.15rem; color: var(--white);
+      cursor: pointer; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .mobile-submenu { list-style: none; padding-left: 14px; margin-top: 8px; display: none; }
+    .mobile-submenu.open { display: block; }
+    .mobile-submenu li a { font-family: var(--sans); font-size: 0.9rem; color: var(--cream-2); padding: 5px 0; }
+    .drawer-overlay {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 1999;
+      opacity: 0; visibility: hidden; transition: var(--transition);
+    }
+    .drawer-overlay.open { opacity: 1; visibility: visible; }
+
+    /* PAGE BANNER */
+    .page-banner {
+      background: linear-gradient(135deg, var(--midnight) 0%, var(--midnight-2) 100%);
+      color: var(--white); padding: 68px 0 54px; position: relative;
+      border-bottom: 1px solid var(--line);
+    }
+    .page-banner::after {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(circle at 85% 20%, rgba(212, 175, 55, 0.12), transparent 45%);
+      pointer-events: none;
+    }
+    .badge-label {
+      display: inline-block; font-size: 0.78rem; text-transform: uppercase;
+      letter-spacing: 0.16em; font-weight: 700; color: var(--gold);
+      background: rgba(212, 175, 55, 0.12); padding: 5px 14px; border-radius: 50px;
+      border: 1px solid rgba(212, 175, 55, 0.35); margin-bottom: 14px;
+    }
+    .banner-title {
+      font-family: var(--serif); font-size: clamp(2rem, 4vw, 2.85rem);
+      font-weight: 700; color: var(--white); line-height: 1.2; margin-bottom: 12px;
+    }
+    .banner-title span { color: var(--gold-soft); }
+    .banner-sub { font-size: 1.1rem; color: var(--cream-2); max-width: 680px; font-weight: 300; }
+
+    /* SECTION STYLES */
+    .section-pad { padding: 72px 0; }
+    .bg-cream { background-color: var(--cream); }
+    .section-header { text-align: center; max-width: 720px; margin: 0 auto 48px; }
+    .section-tag {
+      font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.18em; color: var(--sapphire); margin-bottom: 8px;
+    }
+    .section-title {
+      font-family: var(--serif); font-size: clamp(1.8rem, 3.2vw, 2.3rem);
+      color: var(--midnight); line-height: 1.25; margin-bottom: 14px;
+    }
+    .section-desc { font-size: 1.05rem; color: var(--slate); font-weight: 300; }
+    .divider-gold { width: 60px; height: 3px; background: var(--gold); margin: 18px auto 0; border-radius: 2px; }
+
+    /* ACCORDION COMPONENT */
+    .faq-wrapper { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+    .faq-item {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+    .faq-item:hover { border-color: var(--gold); }
+    .faq-item.active { border-color: var(--gold); box-shadow: var(--shadow-md); }
+    
+    .faq-button {
+      width: 100%; text-align: left; background: transparent; border: none;
+      padding: 22px 28px; cursor: pointer; display: flex; align-items: center;
+      justify-content: space-between; gap: 16px; font-family: var(--serif);
+      font-size: 1.15rem; font-weight: 700; color: var(--midnight);
+      transition: var(--transition);
+    }
+    .faq-button:hover, .faq-item.active .faq-button { color: var(--sapphire); }
+    .faq-icon {
+      width: 24px; height: 24px; flex-shrink: 0; border-radius: 50%;
+      background: var(--cream); border: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--midnight); transition: var(--transition);
+    }
+    .faq-icon svg { width: 12px; height: 12px; transition: var(--transition); }
+    .faq-item.active .faq-icon {
+      background: var(--gold); border-color: var(--gold); color: var(--midnight);
+      transform: rotate(180deg);
+    }
+    .faq-content {
+      padding: 0 28px 24px; color: var(--slate); font-size: 1rem; line-height: 1.7;
+      display: none; border-top: 1px solid rgba(0,0,0,0.04); padding-top: 16px;
+    }
+    .faq-item.active .faq-content { display: block; }
+    .faq-content p + p { margin-top: 12px; }
+
+    /* LEGAL HIGHLIGHT BOX */
+    .legal-callout {
+      background: var(--midnight); color: var(--white);
+      padding: 36px 32px; border-radius: var(--radius);
+      border-left: 4px solid var(--gold); margin: 48px auto 0; max-width: 860px;
+    }
+    .legal-callout h3 {
+      font-family: var(--serif); font-size: 1.3rem; color: var(--gold-soft); margin-bottom: 10px;
+    }
+    .legal-callout p { color: var(--cream-2); font-size: 0.95rem; line-height: 1.7; }
+
+    /* CTA BOX */
+    .faq-cta {
+      background: var(--cream); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 44px 32px; text-align: center;
+      max-width: 860px; margin: 48px auto 0;
+    }
+    .faq-cta h3 { font-family: var(--serif); font-size: 1.5rem; color: var(--midnight); margin-bottom: 10px; }
+    .faq-cta p { color: var(--slate); font-size: 1rem; max-width: 580px; margin: 0 auto 20px; }
+    .btn-gold {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--gold); color: var(--midnight); font-weight: 700;
+      font-size: 0.88rem; text-transform: uppercase; letter-spacing: 0.08em;
+      padding: 12px 28px; border-radius: var(--radius); transition: var(--transition);
+    }
+    .btn-gold:hover { background: var(--gold-soft); color: var(--midnight); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+
+    /* FOOTER */
+    footer.site-footer {
+      background: var(--midnight); color: var(--cream-2);
+      border-top: 3px solid var(--gold); padding: 64px 0 28px;
+    }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1.2fr; gap: 40px; margin-bottom: 48px;
+    }
+    .footer-col-brand .brand-title { font-size: 1.45rem; margin-bottom: 12px; }
+    .footer-bio { font-size: 0.9rem; color: #B0BECC; line-height: 1.65; margin-bottom: 20px; }
+    .footer-social-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 10px; font-weight: 700; }
+    .footer-social-links { display: flex; gap: 14px; }
+    .footer-social-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,0.08);
+      color: var(--gold-soft); border: 1px solid rgba(212, 175, 55, 0.3); transition: var(--transition);
+    }
+    .footer-social-btn:hover { background: var(--gold); color: var(--midnight); transform: translateY(-3px); }
+    .footer-col h4 {
+      font-family: var(--serif); font-size: 1.05rem; color: var(--white);
+      margin-bottom: 18px; position: relative; padding-bottom: 8px;
+    }
+    .footer-col h4::after {
+      content: ''; position: absolute; bottom: 0; left: 0; width: 28px; height: 2px; background: var(--gold);
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-links li a { font-size: 0.88rem; color: #B0BECC; transition: var(--transition); }
+    .footer-links li a:hover { color: var(--gold-soft); padding-left: 4px; }
+    .footer-contact-info p { font-size: 0.88rem; color: #B0BECC; line-height: 1.6; margin-bottom: 12px; }
+    .footer-email-link { color: var(--gold-soft); font-weight: 700; text-decoration: underline; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+    }
+    .copyright { font-size: 0.82rem; color: #8C9BAE; }
+    .footer-legal-notice { font-size: 0.78rem; color: #8C9BAE; max-width: 600px; text-align: right; }
+
+    /* RESPONSIVE */
+    @media (max-width: 992px) {
+      .nav-desktop { display: none; }
+      .burger-btn { display: block; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-legal-notice { text-align: left; }
+    }
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .faq-button { font-size: 1.05rem; padding: 18px 20px; }
+      .faq-content { padding: 0 20px 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body data-page="faq">
+
+  <!-- ACCESSIBLE LOADER -->
+  <div id="loader" role="status" aria-label="Loading page content">
+    <div class="loader-icon" aria-hidden="true">
+      <svg viewBox="0 0 86 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="22" cy="15" r="11" stroke="#D4AF37" stroke-width="2.2" />
+        <circle cx="64" cy="15" r="11" stroke="#D4AF37" stroke-width="2.2" />
+        <path d="M33 15C39 12 47 12 53 15" stroke="#D4AF37" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M11 15C7 11 4 10 2 10M75 15C79 11 82 10 84 10" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </div>
+    <div class="loader-text">Frank R. Southers</div>
+  </div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-group" aria-label="Frank R. Southers, Author Home">
+        <div class="brand-title">Frank R. <span>Southers</span></div>
+        <div class="brand-sub">Author</div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        
+        <div class="nav-dropdown">
+          <a href="books.html" class="nav-link nav-dropdown-toggle">
+            Books
+            <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="books.html" class="dropdown-item dropdown-featured">All Twelve Books</a>
+            <div class="dropdown-divider"></div>
+            <a href="grievance-committee.html" class="dropdown-item">The Grievance Committee—Book One</a>
+            <a href="serious-mistake.html" class="dropdown-item">A Serious Mistake</a>
+            <a href="to-get-even.html" class="dropdown-item">To Get Even, a Novel</a>
+            <a href="lawyer-magic.html" class="dropdown-item">Lawyer Magic</a>
+            <a href="senator-white.html" class="dropdown-item">Senator White</a>
+            <a href="escape-from-apartheid.html" class="dropdown-item">Escape from Apartheid</a>
+            <a href="the-home.html" class="dropdown-item">The Home, a novel</a>
+            <a href="lawyer-short-stories.html" class="dropdown-item">Lawyer Short Stories</a>
+            <a href="more-lawyer-short-stories.html" class="dropdown-item">More Lawyer Short Stories</a>
+            <a href="persons-of-interest.html" class="dropdown-item">Persons of Interest</a>
+            <a href="puppy-dog-tales.html" class="dropdown-item">Puppy Dog Tales</a>
+            <a href="surprises.html" class="dropdown-item">Surprises (2026 Collection)</a>
+          </div>
+        </div>
+
+        <a href="reviews.html" class="nav-link">Reviews</a>
+        <a href="news-events.html" class="nav-link">News &amp; Events</a>
+        <a href="faq.html" class="nav-link current">FAQ</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener noreferrer" class="header-cta">
+        Amazon Store
+      </a>
+
+      <button class="burger-btn" id="burgerBtn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    <ul class="mobile-menu-list">
+      <li class="mobile-menu-item"><a href="index.html">Home</a></li>
+      <li class="mobile-menu-item"><a href="about.html">About the Author</a></li>
+      <li class="mobile-menu-item">
+        <div class="mobile-submenu-toggle" id="mobileSubmenuToggle">
+          <span>Books Collection</span>
+          <span>&dtrif;</span>
+        </div>
+        <ul class="mobile-submenu" id="mobileSubmenu">
+          <li><a href="books.html" style="font-weight:700; color:var(--gold-soft);">View All 12 Books</a></li>
+          <li><a href="grievance-committee.html">The Grievance Committee—Book One</a></li>
+          <li><a href="serious-mistake.html">A Serious Mistake</a></li>
+          <li><a href="to-get-even.html">To Get Even, a Novel</a></li>
+          <li><a href="lawyer-magic.html">Lawyer Magic</a></li>
+          <li><a href="senator-white.html">Senator White</a></li>
+          <li><a href="escape-from-apartheid.html">Escape from Apartheid</a></li>
+          <li><a href="the-home.html">The Home, a novel</a></li>
+          <li><a href="lawyer-short-stories.html">Lawyer Short Stories</a></li>
+          <li><a href="more-lawyer-short-stories.html">More Lawyer Short Stories</a></li>
+          <li><a href="persons-of-interest.html">Persons of Interest</a></li>
+          <li><a href="puppy-dog-tales.html">Puppy Dog Tales</a></li>
+          <li><a href="surprises.html">Surprises</a></li>
+        </ul>
+      </li>
+      <li class="mobile-menu-item"><a href="reviews.html">Editorial Reviews</a></li>
+      <li class="mobile-menu-item"><a href="news-events.html">News &amp; Events</a></li>
+      <li class="mobile-menu-item"><a href="faq.html" class="current">FAQ</a></li>
+      <li class="mobile-menu-item"><a href="contact.html">Contact &amp; Signed Copies</a></li>
+    </ul>
+    <div style="margin-top: 32px;">
+      <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener noreferrer" class="btn-gold" style="width:100%; justify-content:center;">
+        Amazon Author Store
+      </a>
+    </div>
+  </aside>
+
+  <!-- BANNER -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="badge-label">Reader Guide &amp; Reference</span>
+      <h1 class="banner-title">Frequently Asked <span>Questions</span></h1>
+      <p class="banner-sub">Clear answers regarding Frank R. Southers, his legal career, book genres, formats, and ordering information.</p>
+    </div>
+  </section>
+
+  <!-- FAQ MAIN ACCORDION -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Common Inquiries</div>
+        <h2 class="section-title">Author, Books &amp; Ordering</h2>
+        <p class="section-desc">Click any question below to expand the detailed response.</p>
+        <div class="divider-gold"></div>
+      </div>
+
+      <div class="faq-wrapper" id="faqAccordion">
+
+        <!-- Question 1: Mandatory Legal Status -->
+        <div class="faq-item active">
+          <button class="faq-button" aria-expanded="true" aria-controls="faq-ans-1" id="faq-btn-1">
+            <span>Is Frank currently practising law?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-1" role="region" aria-labelledby="faq-btn-1">
+            <p><strong>Frank R. Southers is still a lawyer, but he is not currently practising law or trying cases. He was a trial lawyer during his legal career.</strong></p>
+            <p>Throughout his courtroom career, he tried more than fifty jury trials, was certified as a Personal Injury Trial Specialist by the Texas Board of Legal Specialization, held membership in the prestigious American Board of Trial Advocates (ABOTA), and served as an adjunct law professor for twenty years teaching Trial Law and Texas Procedure.</p>
+          </div>
+        </div>
+
+        <!-- Question 2: Who is Frank R. Southers? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-2" id="faq-btn-2">
+            <span>Who is Frank R. Southers?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-2" role="region" aria-labelledby="faq-btn-2">
+            <p>Frank R. Southers is an American author of twelve published books. A native of San Antonio, Texas, he earned his undergraduate and law degrees from St. Mary&rsquo;s University. He spent decades in trial practice, served as chairman of a State Bar of Texas Grievance Committee, and later dedicated his full creative energy to writing fiction, drama, and short stories.</p>
+          </div>
+        </div>
+
+        <!-- Question 3: What genres does Frank write? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-3" id="faq-btn-3">
+            <span>What genres does Frank write?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-3" role="region" aria-labelledby="faq-btn-3">
+            <p>His published works span a wide spectrum of storytelling:</p>
+            <ul style="padding-left: 20px; margin-top: 8px;">
+              <li><strong>Legal Thrillers &amp; Courtroom Drama:</strong> <em>The Grievance Committee—Book One</em>, <em>A Serious Mistake</em>, <em>To Get Even, a Novel</em>, <em>Lawyer Magic</em>, <em>Senator White</em>.</li>
+              <li><strong>Historical Fiction &amp; International Drama:</strong> <em>Escape from Apartheid</em>.</li>
+              <li><strong>Coming-of-Age Historical Novel:</strong> <em>The Home, a novel</em>.</li>
+              <li><strong>Murder Mystery:</strong> <em>Persons of Interest</em>.</li>
+              <li><strong>Short Story Collections:</strong> <em>Lawyer Short Stories</em>, <em>More Lawyer Short Stories</em>, and <em>Surprises</em> (2026).</li>
+              <li><strong>Canine Drama / Illustrated:</strong> <em>Puppy Dog Tales</em> (co-authored with Don Rose).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Question 4: How many books has Frank published? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-4" id="faq-btn-4">
+            <span>How many books has Frank published?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-4" role="region" aria-labelledby="faq-btn-4">
+            <p>Frank R. Southers has published twelve complete titles between 2011 and 2026. Every book is in active print and digital distribution worldwide.</p>
+          </div>
+        </div>
+
+        <!-- Question 5: Where can readers purchase his books? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-5" id="faq-btn-5">
+            <span>Where can readers purchase his books?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-5" role="region" aria-labelledby="faq-btn-5">
+            <p>All twelve books are available for purchase online through the verified <a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener noreferrer">Amazon Author Store for Frank R. Southers</a>. Additionally, <em>Puppy Dog Tales</em> is distributed in trade paperback through Mascot Kids (an imprint of Amplify Publishing Group) and available at Barnes &amp; Noble and other major booksellers.</p>
+          </div>
+        </div>
+
+        <!-- Question 6: What formats are available? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-6" id="faq-btn-6">
+            <span>Are the books available in both Paperback and Kindle formats?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-6" role="region" aria-labelledby="faq-btn-6">
+            <p>Yes. All of Frank R. Southers&rsquo; titles are published in quality paperback editions as well as digital Kindle eBook editions, accessible across all Kindle devices and the free Amazon Kindle app on iOS, Android, and desktop.</p>
+          </div>
+        </div>
+
+        <!-- Question 7: What is The Home, a novel about? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-7" id="faq-btn-7">
+            <span>What is &ldquo;The Home, a novel&rdquo; about?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-7" role="region" aria-labelledby="faq-btn-7">
+            <p><em>The Home, a novel</em> is an emotionally resonant story following 13-year-old Johnny Porter during his stay at an orphans&rsquo; home between May 1951 and July 1952. It chronicles his encounters with unforgettable peers, strict dorm mothers, a complex family background, and the enduring human spirit of youth in 1950s America.</p>
+          </div>
+        </div>
+
+        <!-- Question 8: Is Puppy Dog Tales co-authored? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-8" id="faq-btn-8">
+            <span>Is &ldquo;Puppy Dog Tales&rdquo; written for children or adults?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-8" role="region" aria-labelledby="faq-btn-8">
+            <p><em>Puppy Dog Tales</em> is co-authored by Frank R. Southers and Don Rose. Although published under the Mascot Kids imprint (Amplify Publishing Group), it is specifically written for readers ages 13 and older, as well as adult dog lovers. It contains genuine and poignant adult themes that reflect the real challenges, loyalties, and life cycles of beloved canine companions.</p>
+          </div>
+        </div>
+
+        <!-- Question 9: Can readers request author-signed copies? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-9" id="faq-btn-9">
+            <span>Can readers obtain personalized or author-signed copies?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-9" role="region" aria-labelledby="faq-btn-9">
+            <p>Yes. Readers wishing to obtain author-signed copies may submit a request through the <a href="contact.html">official contact page</a>. The author&rsquo;s office will reply with current availability, pricing, packaging, and postage options.</p>
+          </div>
+        </div>
+
+        <!-- Question 10: How do I contact the author? -->
+        <div class="faq-item">
+          <button class="faq-button" aria-expanded="false" aria-controls="faq-ans-10" id="faq-btn-10">
+            <span>How can I send a message or inquiry to Frank R. Southers?</span>
+            <div class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 10 6" fill="currentColor"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+          </button>
+          <div class="faq-content" id="faq-ans-10" role="region" aria-labelledby="faq-btn-10">
+            <p>You can send messages directly through the secure form on our <a href="contact.html">Contact page</a> or via email to <a href="mailto:southersbooks@gmail.com">southersbooks@gmail.com</a>. All reader notes, review feedback, and event inquiries are reviewed by the author&rsquo;s representative.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- LEGAL SUMMARY CALLOUT -->
+      <div class="legal-callout">
+        <h3>Official Professional Standing</h3>
+        <p>Frank R. Southers is still a lawyer, but he is not currently practising law or trying cases. He was a trial lawyer during his legal career. All legal proceedings, ethics investigations, and trial strategies in his fiction draw upon his extensive past background as a board-certified personal injury trial specialist and grievance committee chairman.</p>
+      </div>
+
+      <!-- STILL HAVE QUESTIONS CTA -->
+      <div class="faq-cta">
+        <h3>Still Have a Question?</h3>
+        <p>If your question is not covered above, please feel free to send a direct message through our contact desk.</p>
+        <a href="contact.html" class="btn-gold">Contact the Author</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <div class="brand-title">Frank R. <span>Southers</span></div>
+          <p class="footer-bio">
+            Frank R. Southers is an American author of twelve books spanning legal thrillers, historical fiction, drama, and short stories. A Texas lawyer and former trial attorney certified as a Personal Injury Trial Specialist by the Texas Board of Legal Specialization and member of the American Board of Trial Advocates (ABOTA), he taught trial law as an adjunct law professor for twenty years.
+          </p>
+          <div class="footer-social-title">Connect with the Author</div>
+          <div class="footer-social-links">
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="TikTok">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.24 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="X (formerly Twitter)">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Frank R. Southers</a></li>
+            <li><a href="books.html">All Twelve Books</a></li>
+            <li><a href="reviews.html">Editorial Reviews</a></li>
+            <li><a href="news-events.html">News &amp; Events</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact &amp; Signed Copies</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Featured Titles</h4>
+          <ul class="footer-links">
+            <li><a href="grievance-committee.html">The Grievance Committee</a></li>
+            <li><a href="the-home.html">The Home, a novel</a></li>
+            <li><a href="escape-from-apartheid.html">Escape from Apartheid</a></li>
+            <li><a href="surprises.html">Surprises (2026)</a></li>
+            <li><a href="puppy-dog-tales.html">Puppy Dog Tales</a></li>
+            <li><a href="serious-mistake.html">A Serious Mistake</a></li>
+            <li><a href="to-get-even.html">To Get Even, a Novel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Inquiries</h4>
+          <div class="footer-contact-info">
+            <p>For reader messages, media inquiries, and author-signed copies, please contact the author&rsquo;s desk:</p>
+            <p><a href="mailto:southersbooks@gmail.com" class="footer-email-link">southersbooks@gmail.com</a></p>
+            <p style="margin-top:14px;"><a href="https://www.amazon.com/stores/Frank-R.-Southers/author/B00GUS0MBS?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener noreferrer" class="btn-gold" style="padding:8px 16px; font-size:0.78rem;">Visit Amazon Store</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright">&copy; 2026 Frank R. Southers. All Rights Reserved.</div>
+        <div class="footer-legal-notice">
+          Author of Legal Thrillers, Historical Fiction, Drama and Short Stories.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Failsafe Loader Dismissal
+    (function(){
+      function hideLoader() { document.body.classList.add('loaded'); }
+      window.addEventListener('load', function(){ setTimeout(hideLoader, 500); });
+      setTimeout(hideLoader, 2800);
+    })();
+
+    // Mobile Navigation Drawer Toggle
+    (function(){
+      var burger = document.getElementById('burgerBtn');
+      var drawer = document.getElementById('mobileDrawer');
+      var overlay = document.getElementById('drawerOverlay');
+      var closeBtn = document.getElementById('drawerClose');
+      var subToggle = document.getElementById('mobileSubmenuToggle');
+      var submenu = document.getElementById('mobileSubmenu');
+
+      function openDrawer(){
+        drawer.classList.add('open');
+        overlay.classList.add('open');
+        burger.setAttribute('aria-expanded', 'true');
+        drawer.setAttribute('aria-hidden', 'false');
+      }
+      function closeDrawer(){
+        drawer.classList.remove('open');
+        overlay.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+        drawer.setAttribute('aria-hidden', 'true');
+      }
+
+      if(burger) burger.addEventListener('click', openDrawer);
+      if(closeBtn) closeBtn.addEventListener('click', closeDrawer);
+      if(overlay) overlay.addEventListener('click', closeDrawer);
+
+      if(subToggle && submenu){
+        subToggle.addEventListener('click', function(){
+          submenu.classList.toggle('open');
+        });
+      }
+    })();
+
+    // Interactive Accordion with Accessible ARIA Management
+    (function(){
+      var accordion = document.getElementById('faqAccordion');
+      if(!accordion) return;
+
+      var buttons = accordion.querySelectorAll('.faq-button');
+      buttons.forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var item = btn.closest('.faq-item');
+          var isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+          // Close all items
+          accordion.querySelectorAll('.faq-item').forEach(function(otherItem){
+            otherItem.classList.remove('active');
+            var otherBtn = otherItem.querySelector('.faq-button');
+            if(otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          });
+
+          // Toggle clicked item
+          if(!isExpanded){
+            item.classList.add('active');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
